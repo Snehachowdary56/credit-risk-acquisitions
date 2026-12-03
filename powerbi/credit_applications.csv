@@ -1,0 +1,1001 @@
+application_id,purpose,term_months,term_band,amount_dm,age,age_band,checking_account,credit_history,score,score_band,decision,prob_default,bad,expected_loss_dm
+1,domestic appliances,6,1-12 months,1169,67,60+,... < 100 DM,critical account/other credits existing,551,540+,Auto-approve,0.0987,0,51.92
+2,domestic appliances,48,37+ months,5951,22,<25,0 <= ... < 200 DM,existing credits paid back duly till now,495,480-499,Auto-decline,0.4312,1,1154.73
+3,retraining,12,1-12 months,2096,49,45-59,no checking account,critical account/other credits existing,538,520-539,Refer to review,0.1463,0,137.99
+4,radio/television,42,37+ months,7882,45,45-59,... < 100 DM,existing credits paid back duly till now,470,<480,Auto-decline,0.646,0,2291.3
+5,car (new),24,13-24 months,4870,53,45-59,... < 100 DM,delay in paying off in the past,459,<480,Auto-decline,0.7245,1,1587.74
+6,retraining,36,25-36 months,9055,35,35-44,no checking account,existing credits paid back duly till now,517,500-519,Auto-decline,0.2613,0,1064.73
+7,radio/television,24,13-24 months,2835,53,45-59,no checking account,existing credits paid back duly till now,553,540+,Auto-approve,0.092,0,117.37
+8,car (used),36,25-36 months,6948,35,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,494,480-499,Auto-decline,0.4413,0,1379.77
+9,domestic appliances,12,1-12 months,3059,61,60+,no checking account,existing credits paid back duly till now,609,540+,Auto-approve,0.0144,0,19.82
+10,car (new),30,25-36 months,5234,28,25-34,0 <= ... < 200 DM,critical account/other credits existing,485,480-499,Auto-decline,0.5226,1,1230.88
+11,car (new),12,1-12 months,1295,25,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,496,480-499,Auto-decline,0.4211,1,245.4
+12,others,48,37+ months,4308,24,<25,... < 100 DM,existing credits paid back duly till now,454,<480,Auto-decline,0.7606,1,1474.5
+13,domestic appliances,12,1-12 months,1567,22,<25,0 <= ... < 200 DM,existing credits paid back duly till now,530,520-539,Refer to review,0.1861,0,131.23
+14,car (new),24,13-24 months,1199,60,60+,... < 100 DM,critical account/other credits existing,493,480-499,Auto-decline,0.4473,1,241.34
+15,car (new),15,13-24 months,1403,28,25-34,... < 100 DM,existing credits paid back duly till now,493,480-499,Auto-decline,0.452,0,285.37
+16,domestic appliances,24,13-24 months,1282,32,25-34,... < 100 DM,existing credits paid back duly till now,508,500-519,Auto-decline,0.3236,1,186.68
+17,domestic appliances,24,13-24 months,2424,53,45-59,no checking account,critical account/other credits existing,587,540+,Auto-approve,0.0302,0,32.94
+18,others,30,25-36 months,8072,25,25-34,... < 100 DM,no credits taken/all credits paid back duly,450,<480,Auto-decline,0.7854,0,2852.89
+19,car (used),24,13-24 months,12579,44,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,495,480-499,Auto-decline,0.4307,1,2438.0
+20,domestic appliances,24,13-24 months,3430,31,25-34,no checking account,existing credits paid back duly till now,564,540+,Auto-approve,0.065,0,100.33
+21,car (new),9,1-12 months,2134,48,45-59,no checking account,critical account/other credits existing,553,540+,Auto-approve,0.0913,0,87.68
+22,domestic appliances,6,1-12 months,2647,44,35-44,... < 100 DM,existing credits paid back duly till now,530,520-539,Refer to review,0.1833,0,218.34
+23,car (new),10,1-12 months,2241,48,45-59,... < 100 DM,critical account/other credits existing,498,480-499,Auto-decline,0.4059,0,409.33
+24,car (used),12,1-12 months,1804,44,35-44,0 <= ... < 200 DM,critical account/other credits existing,533,520-539,Refer to review,0.1681,0,136.46
+25,radio/television,10,1-12 months,2069,26,25-34,no checking account,critical account/other credits existing,576,540+,Auto-approve,0.0438,0,40.78
+26,radio/television,6,1-12 months,1374,36,35-44,... < 100 DM,existing credits paid back duly till now,491,480-499,Auto-decline,0.4641,0,286.95
+27,domestic appliances,6,1-12 months,426,39,35-44,no checking account,no credits taken/all credits paid back duly,531,520-539,Refer to review,0.1783,0,34.18
+28,domestic appliances,12,1-12 months,409,42,35-44,... >= 200 DM / salary for at least 1 year,all credits at this bank paid back duly,539,520-539,Refer to review,0.1432,0,26.36
+29,domestic appliances,7,1-12 months,2415,34,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,524,520-539,Refer to review,0.2153,0,233.98
+30,others,60,37+ months,6836,63,60+,... < 100 DM,delay in paying off in the past,462,<480,Auto-decline,0.7032,1,2163.18
+31,others,18,13-24 months,1913,36,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,493,480-499,Auto-decline,0.4499,0,387.3
+32,radio/television,24,13-24 months,4020,27,25-34,... < 100 DM,existing credits paid back duly till now,469,<480,Auto-decline,0.6527,0,1180.73
+33,car (new),18,13-24 months,5866,30,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,485,480-499,Auto-decline,0.5205,0,1373.96
+34,others,12,1-12 months,1264,57,45-59,no checking account,critical account/other credits existing,565,540+,Auto-approve,0.0637,0,36.23
+35,radio/television,12,1-12 months,1474,33,25-34,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,513,500-519,Auto-decline,0.2897,0,192.16
+36,domestic appliances,45,37+ months,4746,25,25-34,0 <= ... < 200 DM,critical account/other credits existing,495,480-499,Auto-decline,0.43,1,918.35
+37,retraining,48,37+ months,6110,31,25-34,no checking account,critical account/other credits existing,480,480-499,Auto-decline,0.5599,0,1539.45
+38,domestic appliances,18,13-24 months,2100,37,35-44,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,532,520-539,Refer to review,0.1767,1,166.98
+39,repairs,10,1-12 months,1225,37,35-44,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,505,500-519,Auto-decline,0.3511,0,193.54
+40,domestic appliances,9,1-12 months,458,24,<25,0 <= ... < 200 DM,existing credits paid back duly till now,519,500-519,Auto-decline,0.2461,0,50.72
+41,domestic appliances,30,25-36 months,2333,30,25-34,no checking account,existing credits paid back duly till now,559,540+,Auto-approve,0.0766,0,80.42
+42,domestic appliances,12,1-12 months,1158,26,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,539,520-539,Refer to review,0.141,0,73.48
+43,education,18,13-24 months,6204,44,35-44,0 <= ... < 200 DM,delay in paying off in the past,491,480-499,Auto-decline,0.4654,0,1299.3
+44,car (used),30,25-36 months,6187,24,<25,... < 100 DM,critical account/other credits existing,531,520-539,Refer to review,0.1779,0,495.3
+45,car (used),48,37+ months,6143,58,45-59,... < 100 DM,critical account/other credits existing,483,480-499,Auto-decline,0.5391,1,1490.26
+46,car (new),11,1-12 months,1393,35,35-44,no checking account,critical account/other credits existing,538,520-539,Refer to review,0.1468,0,92.02
+47,domestic appliances,36,25-36 months,2299,39,35-44,no checking account,existing credits paid back duly till now,560,540+,Auto-approve,0.0749,0,77.49
+48,car (used),6,1-12 months,1352,23,<25,... < 100 DM,existing credits paid back duly till now,539,520-539,Refer to review,0.1435,0,87.31
+49,car (new),11,1-12 months,7228,39,35-44,no checking account,critical account/other credits existing,537,520-539,Refer to review,0.1524,0,495.7
+50,domestic appliances,12,1-12 months,2073,28,25-34,no checking account,existing credits paid back duly till now,552,540+,Auto-approve,0.0954,0,88.99
+51,radio/television,24,13-24 months,2333,29,25-34,0 <= ... < 200 DM,delay in paying off in the past,506,500-519,Auto-decline,0.3426,0,359.68
+52,car (used),27,25-36 months,5965,30,25-34,0 <= ... < 200 DM,delay in paying off in the past,525,520-539,Refer to review,0.2124,0,570.13
+53,domestic appliances,12,1-12 months,1262,25,25-34,no checking account,existing credits paid back duly till now,563,540+,Auto-approve,0.0674,0,38.28
+54,car (used),18,13-24 months,3378,31,25-34,no checking account,existing credits paid back duly till now,580,540+,Auto-approve,0.0385,0,58.52
+55,car (new),36,25-36 months,2225,57,45-59,0 <= ... < 200 DM,delay in paying off in the past,462,<480,Auto-decline,0.7039,1,704.78
+56,car (new),6,1-12 months,783,26,25-34,no checking account,all credits at this bank paid back duly,559,540+,Auto-approve,0.0768,0,27.06
+57,domestic appliances,12,1-12 months,6468,52,45-59,0 <= ... < 200 DM,existing credits paid back duly till now,538,520-539,Refer to review,0.1447,1,421.16
+58,domestic appliances,36,25-36 months,9566,31,25-34,no checking account,critical account/other credits existing,534,520-539,Refer to review,0.1623,0,698.65
+59,car (new),18,13-24 months,1961,23,<25,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,521,520-539,Refer to review,0.2377,0,209.76
+60,radio/television,36,25-36 months,6229,23,<25,... < 100 DM,critical account/other credits existing,449,<480,Auto-decline,0.7865,1,2204.6
+61,others,9,1-12 months,1391,27,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,504,500-519,Auto-decline,0.36,0,225.34
+62,domestic appliances,15,13-24 months,1537,50,45-59,0 <= ... < 200 DM,critical account/other credits existing,562,540+,Auto-approve,0.0689,0,47.65
+63,others,36,25-36 months,1953,61,60+,0 <= ... < 200 DM,no credits taken/all credits paid back duly,443,<480,Auto-decline,0.8194,1,720.13
+64,others,48,37+ months,14421,25,25-34,0 <= ... < 200 DM,no credits taken/all credits paid back duly,445,<480,Auto-decline,0.8096,1,5253.86
+65,domestic appliances,24,13-24 months,3181,26,25-34,no checking account,existing credits paid back duly till now,533,520-539,Refer to review,0.1698,0,243.06
+66,education,27,25-36 months,5190,48,45-59,no checking account,existing credits paid back duly till now,546,540+,Auto-approve,0.1144,0,267.18
+67,domestic appliances,12,1-12 months,2171,29,25-34,no checking account,existing credits paid back duly till now,544,540+,Auto-approve,0.1237,0,120.85
+68,car (new),12,1-12 months,1007,22,<25,0 <= ... < 200 DM,existing credits paid back duly till now,517,500-519,Auto-decline,0.2628,0,119.09
+69,retraining,36,25-36 months,1819,37,35-44,no checking account,existing credits paid back duly till now,482,480-499,Auto-decline,0.5445,1,445.7
+70,domestic appliances,36,25-36 months,2394,25,25-34,no checking account,existing credits paid back duly till now,538,520-539,Refer to review,0.1447,0,155.89
+71,car (used),36,25-36 months,8133,30,25-34,no checking account,existing credits paid back duly till now,515,500-519,Auto-decline,0.2782,0,1018.17
+72,domestic appliances,7,1-12 months,730,46,45-59,no checking account,critical account/other credits existing,580,540+,Auto-approve,0.0384,0,12.61
+73,furniture/equipment,8,1-12 months,1164,51,45-59,... < 100 DM,critical account/other credits existing,497,480-499,Auto-decline,0.4164,0,218.11
+74,others,42,37+ months,5954,41,35-44,0 <= ... < 200 DM,critical account/other credits existing,485,480-499,Auto-decline,0.5217,0,1397.79
+75,retraining,36,25-36 months,1977,40,35-44,... < 100 DM,existing credits paid back duly till now,471,<480,Auto-decline,0.6384,1,567.95
+76,car (used),12,1-12 months,1526,66,60+,... < 100 DM,critical account/other credits existing,533,520-539,Refer to review,0.1689,0,115.98
+77,domestic appliances,42,37+ months,3965,34,25-34,... < 100 DM,existing credits paid back duly till now,473,<480,Auto-decline,0.6182,1,1103.02
+78,domestic appliances,11,1-12 months,4771,51,45-59,0 <= ... < 200 DM,delay in paying off in the past,519,500-519,Auto-decline,0.2497,0,536.09
+79,car (used),54,37+ months,9436,39,35-44,no checking account,no credits taken/all credits paid back duly,540,540+,Auto-approve,0.1365,0,579.61
+80,radio/television,30,25-36 months,3832,22,<25,0 <= ... < 200 DM,existing credits paid back duly till now,487,480-499,Auto-decline,0.4985,0,859.61
+81,domestic appliances,24,13-24 months,5943,44,35-44,no checking account,existing credits paid back duly till now,551,540+,Auto-approve,0.1001,1,267.7
+82,domestic appliances,15,13-24 months,1213,47,45-59,no checking account,existing credits paid back duly till now,575,540+,Auto-approve,0.0449,0,24.51
+83,others,18,13-24 months,1568,24,<25,no checking account,existing credits paid back duly till now,518,500-519,Auto-decline,0.2574,0,181.62
+84,furniture/equipment,24,13-24 months,1755,58,45-59,... < 100 DM,existing credits paid back duly till now,499,480-499,Auto-decline,0.3953,0,312.19
+85,domestic appliances,10,1-12 months,2315,52,45-59,... < 100 DM,existing credits paid back duly till now,526,520-539,Refer to review,0.2078,0,216.48
+86,others,12,1-12 months,1412,29,25-34,no checking account,critical account/other credits existing,564,540+,Auto-approve,0.0659,0,41.87
+87,radio/television,18,13-24 months,1295,27,25-34,0 <= ... < 200 DM,critical account/other credits existing,510,500-519,Auto-decline,0.3113,0,181.41
+88,retraining,36,25-36 months,12612,47,45-59,0 <= ... < 200 DM,existing credits paid back duly till now,457,<480,Auto-decline,0.7418,1,4210.01
+89,car (new),18,13-24 months,2249,30,25-34,... < 100 DM,existing credits paid back duly till now,476,<480,Auto-decline,0.5927,0,599.84
+90,education,12,1-12 months,1108,28,25-34,... < 100 DM,no credits taken/all credits paid back duly,489,480-499,Auto-decline,0.4818,1,240.23
+91,domestic appliances,12,1-12 months,618,56,45-59,no checking account,critical account/other credits existing,573,540+,Auto-approve,0.0487,0,13.54
+92,car (used),12,1-12 months,1409,54,45-59,... < 100 DM,critical account/other credits existing,547,540+,Auto-approve,0.1113,0,70.57
+93,domestic appliances,12,1-12 months,797,33,25-34,no checking account,critical account/other credits existing,584,540+,Auto-approve,0.0339,1,12.16
+94,radio/television,24,13-24 months,3617,20,<25,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,523,520-539,Refer to review,0.223,0,362.97
+95,car (new),12,1-12 months,1318,54,45-59,0 <= ... < 200 DM,existing credits paid back duly till now,530,520-539,Refer to review,0.1846,0,109.49
+96,others,54,37+ months,15945,58,45-59,0 <= ... < 200 DM,no credits taken/all credits paid back duly,419,<480,Auto-decline,0.9128,1,6549.57
+97,retraining,12,1-12 months,2012,61,60+,no checking account,critical account/other credits existing,566,540+,Auto-approve,0.0613,0,55.5
+98,others,18,13-24 months,2622,34,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,487,480-499,Auto-decline,0.5015,0,591.72
+99,domestic appliances,36,25-36 months,2337,36,35-44,0 <= ... < 200 DM,critical account/other credits existing,516,500-519,Auto-decline,0.2671,0,280.9
+100,car (used),20,13-24 months,7057,36,35-44,0 <= ... < 200 DM,delay in paying off in the past,539,520-539,Refer to review,0.1416,0,449.67
+101,car (new),24,13-24 months,1469,41,35-44,no checking account,existing credits paid back duly till now,521,520-539,Refer to review,0.2336,0,154.42
+102,domestic appliances,36,25-36 months,2323,24,<25,0 <= ... < 200 DM,existing credits paid back duly till now,493,480-499,Auto-decline,0.4511,0,471.56
+103,domestic appliances,6,1-12 months,932,24,<25,no checking account,delay in paying off in the past,569,540+,Auto-approve,0.0549,0,23.03
+104,radio/television,9,1-12 months,1919,35,35-44,0 <= ... < 200 DM,critical account/other credits existing,521,520-539,Refer to review,0.2355,0,203.37
+105,car (used),12,1-12 months,2445,26,25-34,no checking account,existing credits paid back duly till now,568,540+,Auto-approve,0.0563,0,61.94
+106,furniture/equipment,24,13-24 months,11938,39,35-44,0 <= ... < 200 DM,critical account/other credits existing,502,500-519,Auto-decline,0.3742,1,2010.24
+107,car (new),18,13-24 months,6458,39,35-44,no checking account,all credits at this bank paid back duly,502,500-519,Auto-decline,0.3758,1,1092.11
+108,car (new),12,1-12 months,6078,32,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,500,500-519,Auto-decline,0.3896,0,1065.59
+109,radio/television,24,13-24 months,7721,30,25-34,... < 100 DM,existing credits paid back duly till now,495,480-499,Auto-decline,0.4299,0,1493.67
+110,others,14,13-24 months,1410,35,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,543,540+,Auto-approve,0.1278,0,81.09
+111,others,6,1-12 months,1449,31,25-34,0 <= ... < 200 DM,delay in paying off in the past,500,500-519,Auto-decline,0.3927,0,256.06
+112,retraining,15,13-24 months,392,23,<25,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,491,480-499,Auto-decline,0.4638,0,81.81
+113,car (new),18,13-24 months,6260,28,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,482,480-499,Auto-decline,0.547,0,1540.9
+114,car (new),36,25-36 months,7855,25,25-34,no checking account,critical account/other credits existing,514,500-519,Auto-decline,0.2809,1,992.91
+115,domestic appliances,12,1-12 months,1680,35,35-44,... < 100 DM,existing credits paid back duly till now,544,540+,Auto-approve,0.1234,0,93.29
+116,domestic appliances,48,37+ months,3578,47,45-59,no checking account,critical account/other credits existing,574,540+,Auto-approve,0.0465,0,74.87
+117,domestic appliances,42,37+ months,7174,30,25-34,... < 100 DM,existing credits paid back duly till now,507,500-519,Auto-decline,0.3316,1,1070.5
+118,radio/television,10,1-12 months,2132,27,25-34,... < 100 DM,critical account/other credits existing,507,500-519,Auto-decline,0.3364,0,322.74
+119,radio/television,33,25-36 months,4281,23,<25,... < 100 DM,critical account/other credits existing,520,520-539,Refer to review,0.2419,1,466.01
+120,car (new),12,1-12 months,2366,36,35-44,0 <= ... < 200 DM,critical account/other credits existing,553,540+,Auto-approve,0.0935,0,99.55
+121,domestic appliances,21,13-24 months,1835,25,25-34,... < 100 DM,existing credits paid back duly till now,505,500-519,Auto-decline,0.3476,1,287.03
+122,car (used),24,13-24 months,3868,41,35-44,no checking account,critical account/other credits existing,557,540+,Auto-approve,0.0815,0,141.86
+123,radio/television,12,1-12 months,1768,24,<25,no checking account,existing credits paid back duly till now,538,520-539,Refer to review,0.1454,0,115.68
+124,car (new),10,1-12 months,781,63,60+,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,515,500-519,Auto-decline,0.275,0,96.65
+125,radio/television,18,13-24 months,1924,27,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,515,500-519,Auto-decline,0.2755,1,238.53
+126,car (new),12,1-12 months,2121,30,25-34,... < 100 DM,critical account/other credits existing,509,500-519,Auto-decline,0.3164,0,301.99
+127,domestic appliances,12,1-12 months,701,40,35-44,... < 100 DM,existing credits paid back duly till now,507,500-519,Auto-decline,0.3343,0,105.45
+128,education,12,1-12 months,639,30,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,497,480-499,Auto-decline,0.4141,1,119.07
+129,car (used),12,1-12 months,1860,34,25-34,0 <= ... < 200 DM,critical account/other credits existing,557,540+,Auto-approve,0.0825,0,69.05
+130,car (new),12,1-12 months,3499,29,25-34,... < 100 DM,critical account/other credits existing,509,500-519,Auto-decline,0.3177,1,500.23
+131,car (new),48,37+ months,8487,24,<25,0 <= ... < 200 DM,existing credits paid back duly till now,494,480-499,Auto-decline,0.4365,0,1667.06
+132,retraining,36,25-36 months,6887,29,25-34,... < 100 DM,delay in paying off in the past,433,<480,Auto-decline,0.8668,1,2686.34
+133,radio/television,15,13-24 months,2708,27,25-34,no checking account,existing credits paid back duly till now,540,540+,Auto-approve,0.1392,0,169.63
+134,radio/television,18,13-24 months,1984,47,45-59,no checking account,existing credits paid back duly till now,512,500-519,Auto-decline,0.2987,0,266.68
+135,domestic appliances,60,37+ months,10144,21,<25,no checking account,existing credits paid back duly till now,543,540+,Auto-approve,0.1252,0,571.51
+136,domestic appliances,12,1-12 months,1240,38,35-44,no checking account,critical account/other credits existing,602,540+,Auto-approve,0.0185,0,10.32
+137,car (used),27,25-36 months,8613,27,25-34,no checking account,delay in paying off in the past,576,540+,Auto-approve,0.0434,0,168.21
+138,domestic appliances,12,1-12 months,766,66,60+,0 <= ... < 200 DM,existing credits paid back duly till now,548,540+,Auto-approve,0.1084,1,37.37
+139,domestic appliances,15,13-24 months,2728,35,35-44,0 <= ... < 200 DM,critical account/other credits existing,558,540+,Auto-approve,0.0802,0,98.45
+140,domestic appliances,12,1-12 months,1881,44,35-44,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,545,540+,Auto-approve,0.1168,0,98.87
+141,car (new),6,1-12 months,709,27,25-34,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,556,540+,Auto-approve,0.0853,0,27.21
+142,domestic appliances,36,25-36 months,4795,30,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,462,<480,Auto-decline,0.7055,0,1522.29
+143,domestic appliances,27,25-36 months,3416,27,25-34,... < 100 DM,existing credits paid back duly till now,498,480-499,Auto-decline,0.4048,0,622.26
+144,radio/television,18,13-24 months,2462,22,<25,... < 100 DM,existing credits paid back duly till now,498,480-499,Auto-decline,0.4078,1,451.8
+145,radio/television,21,13-24 months,2288,23,<25,no checking account,critical account/other credits existing,530,520-539,Refer to review,0.1844,0,189.86
+146,others,48,37+ months,3566,30,25-34,0 <= ... < 200 DM,all credits at this bank paid back duly,453,<480,Auto-decline,0.7679,0,1232.25
+147,car (new),6,1-12 months,860,39,35-44,... < 100 DM,critical account/other credits existing,514,500-519,Auto-decline,0.2843,0,110.02
+148,car (new),12,1-12 months,682,51,45-59,no checking account,critical account/other credits existing,555,540+,Auto-approve,0.0858,0,26.33
+149,radio/television,36,25-36 months,5371,28,25-34,... < 100 DM,critical account/other credits existing,473,<480,Auto-decline,0.6193,0,1496.82
+150,domestic appliances,18,13-24 months,1582,46,45-59,no checking account,critical account/other credits existing,595,540+,Auto-approve,0.0234,0,16.66
+151,domestic appliances,6,1-12 months,1346,42,35-44,no checking account,existing credits paid back duly till now,550,540+,Auto-approve,0.1003,0,60.75
+152,domestic appliances,10,1-12 months,1924,38,35-44,no checking account,existing credits paid back duly till now,554,540+,Auto-approve,0.0888,0,76.88
+153,domestic appliances,36,25-36 months,5848,24,<25,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,503,500-519,Auto-decline,0.3655,0,961.85
+154,car (used),24,13-24 months,7758,29,25-34,0 <= ... < 200 DM,critical account/other credits existing,537,520-539,Refer to review,0.1515,0,528.9
+155,others,24,13-24 months,6967,36,35-44,0 <= ... < 200 DM,delay in paying off in the past,475,<480,Auto-decline,0.5999,0,1880.78
+156,radio/television,12,1-12 months,1282,20,<25,... < 100 DM,existing credits paid back duly till now,503,500-519,Auto-decline,0.3675,1,212.01
+157,education,9,1-12 months,1288,48,45-59,... < 100 DM,critical account/other credits existing,514,500-519,Auto-decline,0.2811,0,162.93
+158,business,12,1-12 months,339,45,45-59,... < 100 DM,all credits at this bank paid back duly,466,<480,Auto-decline,0.6785,0,103.51
+159,car (new),24,13-24 months,3512,38,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,500,500-519,Auto-decline,0.3875,0,612.41
+160,domestic appliances,6,1-12 months,1898,34,25-34,no checking account,critical account/other credits existing,604,540+,Auto-approve,0.0172,0,14.69
+161,domestic appliances,24,13-24 months,2872,36,35-44,no checking account,critical account/other credits existing,574,540+,Auto-approve,0.0463,0,59.84
+162,car (new),18,13-24 months,1055,30,25-34,no checking account,critical account/other credits existing,524,520-539,Refer to review,0.2194,0,104.16
+163,repairs,15,13-24 months,1262,36,35-44,no checking account,existing credits paid back duly till now,562,540+,Auto-approve,0.0688,0,39.07
+164,car (new),10,1-12 months,7308,70,60+,0 <= ... < 200 DM,existing credits paid back duly till now,474,<480,Auto-decline,0.6113,0,2010.32
+165,car (new),36,25-36 months,909,36,35-44,no checking account,existing credits paid back duly till now,534,520-539,Refer to review,0.1669,0,68.27
+166,radio/television,6,1-12 months,2978,32,25-34,no checking account,existing credits paid back duly till now,561,540+,Auto-approve,0.0711,0,95.28
+167,radio/television,18,13-24 months,1131,33,25-34,... < 100 DM,existing credits paid back duly till now,473,<480,Auto-decline,0.6164,1,313.72
+168,radio/television,11,1-12 months,1577,20,<25,0 <= ... < 200 DM,existing credits paid back duly till now,520,520-539,Refer to review,0.24,0,170.32
+169,radio/television,24,13-24 months,3972,25,25-34,no checking account,existing credits paid back duly till now,535,520-539,Refer to review,0.1608,0,287.41
+170,others,24,13-24 months,1935,31,25-34,0 <= ... < 200 DM,critical account/other credits existing,521,520-539,Refer to review,0.2345,1,204.19
+171,car (new),15,13-24 months,950,33,25-34,... < 100 DM,no credits taken/all credits paid back duly,462,<480,Auto-decline,0.7056,1,301.64
+172,radio/television,12,1-12 months,763,26,25-34,no checking account,existing credits paid back duly till now,534,520-539,Refer to review,0.1664,0,57.13
+173,radio/television,24,13-24 months,2064,34,25-34,0 <= ... < 200 DM,delay in paying off in the past,500,500-519,Auto-decline,0.3906,1,362.79
+174,domestic appliances,8,1-12 months,1414,33,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,521,520-539,Refer to review,0.2389,0,152.01
+175,retraining,21,13-24 months,3414,26,25-34,... < 100 DM,delay in paying off in the past,468,<480,Auto-decline,0.6612,1,1015.8
+176,car (used),30,25-36 months,7485,53,45-59,no checking account,all credits at this bank paid back duly,525,520-539,Refer to review,0.2106,1,709.35
+177,radio/television,12,1-12 months,2577,42,35-44,... < 100 DM,existing credits paid back duly till now,502,500-519,Auto-decline,0.3767,0,436.84
+178,domestic appliances,6,1-12 months,338,52,45-59,... < 100 DM,critical account/other credits existing,543,540+,Auto-approve,0.1253,0,19.06
+179,domestic appliances,12,1-12 months,1963,31,25-34,no checking account,existing credits paid back duly till now,555,540+,Auto-approve,0.0867,0,76.59
+180,car (new),21,13-24 months,571,65,60+,... < 100 DM,critical account/other credits existing,497,480-499,Auto-decline,0.4139,0,106.35
+181,others,36,25-36 months,9572,28,25-34,no checking account,delay in paying off in the past,501,500-519,Auto-decline,0.3854,1,1660.07
+182,others,36,25-36 months,4455,30,25-34,0 <= ... < 200 DM,delay in paying off in the past,482,480-499,Auto-decline,0.5401,1,1082.77
+183,car (new),21,13-24 months,1647,40,35-44,... < 100 DM,all credits at this bank paid back duly,478,<480,Auto-decline,0.5747,1,425.94
+184,radio/television,24,13-24 months,3777,50,45-59,no checking account,critical account/other credits existing,587,540+,Auto-approve,0.03,0,50.99
+185,car (new),18,13-24 months,884,36,35-44,0 <= ... < 200 DM,critical account/other credits existing,490,480-499,Auto-decline,0.4734,1,188.32
+186,domestic appliances,15,13-24 months,1360,31,25-34,no checking account,critical account/other credits existing,573,540+,Auto-approve,0.0493,0,30.17
+187,car (used),9,1-12 months,5129,74,60+,0 <= ... < 200 DM,all credits at this bank paid back duly,488,480-499,Auto-decline,0.4915,1,1134.41
+188,car (new),16,13-24 months,1175,68,60+,0 <= ... < 200 DM,critical account/other credits existing,496,480-499,Auto-decline,0.4225,0,223.4
+189,domestic appliances,12,1-12 months,674,20,<25,... < 100 DM,existing credits paid back duly till now,519,500-519,Auto-decline,0.2467,1,74.82
+190,radio/television,18,13-24 months,3244,33,25-34,0 <= ... < 200 DM,no credits taken/all credits paid back duly,467,<480,Auto-decline,0.6659,0,972.08
+191,others,24,13-24 months,4591,54,45-59,no checking account,existing credits paid back duly till now,570,540+,Auto-approve,0.0535,1,110.53
+192,others,48,37+ months,3844,34,25-34,0 <= ... < 200 DM,no credits taken/all credits paid back duly,442,<480,Auto-decline,0.8287,1,1433.49
+193,others,27,25-36 months,3915,36,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,502,500-519,Auto-decline,0.3767,1,663.65
+194,domestic appliances,6,1-12 months,2108,29,25-34,no checking account,existing credits paid back duly till now,568,540+,Auto-approve,0.0577,0,54.73
+195,domestic appliances,45,37+ months,3031,21,<25,0 <= ... < 200 DM,existing credits paid back duly till now,514,500-519,Auto-decline,0.2801,1,382.04
+196,retraining,9,1-12 months,1501,34,25-34,0 <= ... < 200 DM,critical account/other credits existing,534,520-539,Refer to review,0.1664,1,112.39
+197,domestic appliances,6,1-12 months,1382,28,25-34,no checking account,critical account/other credits existing,575,540+,Auto-approve,0.0447,0,27.8
+198,radio/television,12,1-12 months,951,27,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,481,480-499,Auto-decline,0.551,1,235.8
+199,car (used),24,13-24 months,2760,36,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,511,500-519,Auto-decline,0.301,0,373.84
+200,radio/television,18,13-24 months,4297,40,35-44,0 <= ... < 200 DM,delay in paying off in the past,495,480-499,Auto-decline,0.4281,1,827.8
+201,retraining,9,1-12 months,936,52,45-59,no checking account,critical account/other credits existing,581,540+,Auto-approve,0.0374,0,15.75
+202,car (new),12,1-12 months,1168,27,25-34,... < 100 DM,existing credits paid back duly till now,486,480-499,Auto-decline,0.5131,0,269.69
+203,others,27,25-36 months,5117,26,25-34,no checking account,delay in paying off in the past,525,520-539,Refer to review,0.2128,0,490.0
+204,business,12,1-12 months,902,21,<25,... < 100 DM,existing credits paid back duly till now,536,520-539,Refer to review,0.1539,1,62.47
+205,car (new),12,1-12 months,1495,38,35-44,no checking account,critical account/other credits existing,561,540+,Auto-approve,0.0726,0,48.84
+206,car (used),30,25-36 months,10623,38,35-44,... < 100 DM,critical account/other credits existing,503,500-519,Auto-decline,0.3639,0,1739.57
+207,radio/television,12,1-12 months,1935,43,35-44,no checking account,critical account/other credits existing,576,540+,Auto-approve,0.0435,0,37.88
+208,repairs,12,1-12 months,1424,26,25-34,0 <= ... < 200 DM,critical account/other credits existing,515,500-519,Auto-decline,0.2768,0,177.37
+209,others,24,13-24 months,6568,21,<25,... < 100 DM,existing credits paid back duly till now,468,<480,Auto-decline,0.6572,0,1942.42
+210,car (used),12,1-12 months,1413,55,45-59,no checking account,existing credits paid back duly till now,609,540+,Auto-approve,0.0143,0,9.09
+211,domestic appliances,9,1-12 months,3074,33,25-34,no checking account,critical account/other credits existing,595,540+,Auto-approve,0.0233,0,32.23
+212,domestic appliances,36,25-36 months,3835,45,45-59,no checking account,existing credits paid back duly till now,569,540+,Auto-approve,0.0546,0,94.23
+213,others,27,25-36 months,5293,50,45-59,... < 100 DM,no credits taken/all credits paid back duly,440,<480,Auto-decline,0.8372,1,1994.08
+214,others,30,25-36 months,1908,66,60+,... >= 200 DM / salary for at least 1 year,delay in paying off in the past,522,520-539,Refer to review,0.2309,1,198.25
+215,domestic appliances,36,25-36 months,3342,51,45-59,no checking account,critical account/other credits existing,562,540+,Auto-approve,0.0686,0,103.17
+216,business,6,1-12 months,932,39,35-44,0 <= ... < 200 DM,critical account/other credits existing,561,540+,Auto-approve,0.0728,0,30.53
+217,others,18,13-24 months,3104,31,25-34,... < 100 DM,no credits taken/all credits paid back duly,460,<480,Auto-decline,0.716,0,1000.11
+218,domestic appliances,36,25-36 months,3913,23,<25,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,517,500-519,Auto-decline,0.2616,0,460.64
+219,radio/television,24,13-24 months,3021,24,<25,... < 100 DM,existing credits paid back duly till now,498,480-499,Auto-decline,0.4107,0,558.33
+220,car (new),10,1-12 months,1364,64,60+,no checking account,existing credits paid back duly till now,550,540+,Auto-approve,0.1022,0,62.73
+221,domestic appliances,12,1-12 months,625,26,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,501,500-519,Auto-decline,0.3848,0,108.22
+222,retraining,12,1-12 months,1200,23,<25,... < 100 DM,existing credits paid back duly till now,476,<480,Auto-decline,0.5988,0,323.35
+223,domestic appliances,12,1-12 months,707,30,25-34,no checking account,existing credits paid back duly till now,538,520-539,Refer to review,0.147,0,46.77
+224,others,24,13-24 months,2978,32,25-34,no checking account,delay in paying off in the past,543,540+,Auto-approve,0.1264,0,169.39
+225,car (used),15,13-24 months,4657,30,25-34,no checking account,existing credits paid back duly till now,576,540+,Auto-approve,0.0437,0,91.58
+226,education,36,25-36 months,2613,27,25-34,no checking account,no credits taken/all credits paid back duly,479,<480,Auto-decline,0.5736,0,674.47
+227,domestic appliances,48,37+ months,10961,27,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,509,500-519,Auto-decline,0.3168,1,1562.6
+228,radio/television,12,1-12 months,7865,53,45-59,... < 100 DM,existing credits paid back duly till now,486,480-499,Auto-decline,0.5069,1,1794.05
+229,domestic appliances,9,1-12 months,1478,22,<25,no checking account,existing credits paid back duly till now,565,540+,Auto-approve,0.064,1,42.57
+230,radio/television,24,13-24 months,3149,22,<25,... < 100 DM,existing credits paid back duly till now,454,<480,Auto-decline,0.7563,0,1071.71
+231,domestic appliances,36,25-36 months,4210,26,25-34,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,517,500-519,Auto-decline,0.2639,1,499.96
+232,car (new),9,1-12 months,2507,51,45-59,no checking account,existing credits paid back duly till now,567,540+,Auto-approve,0.0585,0,66.0
+233,domestic appliances,12,1-12 months,2141,35,35-44,no checking account,existing credits paid back duly till now,567,540+,Auto-approve,0.0594,0,57.23
+234,domestic appliances,18,13-24 months,866,25,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,506,500-519,Auto-decline,0.3406,0,132.73
+235,domestic appliances,4,1-12 months,1544,42,35-44,no checking account,critical account/other credits existing,593,540+,Auto-approve,0.0248,0,17.23
+236,domestic appliances,24,13-24 months,1823,30,25-34,... < 100 DM,existing credits paid back duly till now,485,480-499,Auto-decline,0.5219,1,428.14
+237,car (new),6,1-12 months,14555,23,<25,0 <= ... < 200 DM,existing credits paid back duly till now,509,500-519,Auto-decline,0.319,1,2089.37
+238,others,21,13-24 months,2767,61,60+,0 <= ... < 200 DM,existing credits paid back duly till now,491,480-499,Auto-decline,0.4681,1,582.85
+239,domestic appliances,12,1-12 months,1291,35,35-44,no checking account,critical account/other credits existing,573,540+,Auto-approve,0.0479,0,27.83
+240,domestic appliances,30,25-36 months,2522,39,35-44,... < 100 DM,existing credits paid back duly till now,524,520-539,Refer to review,0.215,0,244.0
+241,car (new),24,13-24 months,915,29,25-34,... < 100 DM,existing credits paid back duly till now,492,480-499,Auto-decline,0.4573,1,188.29
+242,domestic appliances,6,1-12 months,1595,51,45-59,no checking account,existing credits paid back duly till now,571,540+,Auto-approve,0.0523,0,37.54
+243,car (used),48,37+ months,4605,24,<25,... < 100 DM,no credits taken/all credits paid back duly,457,<480,Auto-decline,0.7427,1,1539.06
+244,others,12,1-12 months,1185,27,25-34,no checking account,critical account/other credits existing,566,540+,Auto-approve,0.0607,0,32.37
+245,business,12,1-12 months,3447,35,35-44,no checking account,all credits at this bank paid back duly,567,540+,Auto-approve,0.059,0,91.52
+246,others,24,13-24 months,1258,25,25-34,no checking account,existing credits paid back duly till now,540,540+,Auto-approve,0.1388,0,78.57
+247,domestic appliances,12,1-12 months,717,52,45-59,no checking account,critical account/other credits existing,575,540+,Auto-approve,0.0454,0,14.65
+248,car (new),6,1-12 months,1204,35,35-44,no checking account,no credits taken/all credits paid back duly,487,480-499,Auto-decline,0.4983,0,269.98
+249,radio/television,24,13-24 months,1925,26,25-34,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,513,500-519,Auto-decline,0.2869,0,248.53
+250,domestic appliances,18,13-24 months,433,22,<25,no checking account,existing credits paid back duly till now,534,520-539,Refer to review,0.1659,1,32.33
+251,car (new),6,1-12 months,666,39,35-44,... < 100 DM,critical account/other credits existing,545,540+,Auto-approve,0.1203,0,36.05
+252,radio/television,12,1-12 months,2251,46,45-59,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,543,540+,Auto-approve,0.125,0,126.62
+253,car (new),30,25-36 months,2150,24,<25,0 <= ... < 200 DM,existing credits paid back duly till now,501,500-519,Auto-decline,0.3798,1,367.46
+254,radio/television,24,13-24 months,4151,35,35-44,no checking account,delay in paying off in the past,537,520-539,Refer to review,0.1513,0,282.62
+255,radio/television,9,1-12 months,2030,24,<25,0 <= ... < 200 DM,existing credits paid back duly till now,547,540+,Auto-approve,0.1118,0,102.13
+256,domestic appliances,60,37+ months,7418,27,25-34,0 <= ... < 200 DM,delay in paying off in the past,507,500-519,Auto-decline,0.3348,0,1117.6
+257,domestic appliances,24,13-24 months,2684,35,35-44,no checking account,critical account/other credits existing,560,540+,Auto-approve,0.0747,0,90.22
+258,domestic appliances,12,1-12 months,2149,29,25-34,... < 100 DM,all credits at this bank paid back duly,476,<480,Auto-decline,0.5986,1,578.88
+259,car (used),15,13-24 months,3812,23,<25,no checking account,existing credits paid back duly till now,577,540+,Auto-approve,0.0418,0,71.7
+260,domestic appliances,11,1-12 months,1154,57,45-59,no checking account,critical account/other credits existing,567,540+,Auto-approve,0.0599,0,31.11
+261,radio/television,12,1-12 months,1657,27,25-34,... < 100 DM,existing credits paid back duly till now,507,500-519,Auto-decline,0.3355,0,250.17
+262,domestic appliances,24,13-24 months,1603,55,45-59,... < 100 DM,existing credits paid back duly till now,498,480-499,Auto-decline,0.4057,0,292.65
+263,car (new),18,13-24 months,5302,36,35-44,... < 100 DM,critical account/other credits existing,484,480-499,Auto-decline,0.5265,0,1256.18
+264,retraining,12,1-12 months,2748,57,45-59,no checking account,critical account/other credits existing,546,540+,Auto-approve,0.115,0,142.21
+265,car (new),10,1-12 months,1231,32,25-34,no checking account,critical account/other credits existing,549,540+,Auto-approve,0.1057,0,58.55
+266,domestic appliances,15,13-24 months,802,37,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,531,520-539,Refer to review,0.177,1,63.88
+267,others,36,25-36 months,6304,36,35-44,no checking account,critical account/other credits existing,540,540+,Auto-approve,0.1375,0,390.06
+268,domestic appliances,24,13-24 months,1533,38,35-44,no checking account,existing credits paid back duly till now,529,520-539,Refer to review,0.1875,0,129.35
+269,car (new),14,13-24 months,8978,45,45-59,... < 100 DM,existing credits paid back duly till now,508,500-519,Auto-decline,0.3267,1,1319.9
+270,domestic appliances,24,13-24 months,999,25,25-34,no checking account,existing credits paid back duly till now,562,540+,Auto-approve,0.0688,0,30.93
+271,car (new),18,13-24 months,2662,32,25-34,no checking account,existing credits paid back duly till now,551,540+,Auto-approve,0.0998,0,119.55
+272,radio/television,12,1-12 months,1402,37,35-44,no checking account,critical account/other credits existing,578,540+,Auto-approve,0.0409,0,25.8
+273,car (new),48,37+ months,12169,36,35-44,0 <= ... < 200 DM,all credits at this bank paid back duly,412,<480,Auto-decline,0.9314,0,5100.39
+274,domestic appliances,48,37+ months,3060,28,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,506,500-519,Auto-decline,0.3437,1,473.27
+275,education,30,25-36 months,11998,34,25-34,... < 100 DM,existing credits paid back duly till now,454,<480,Auto-decline,0.7602,1,4104.4
+276,domestic appliances,9,1-12 months,2697,32,25-34,no checking account,existing credits paid back duly till now,564,540+,Auto-approve,0.0651,0,79.01
+277,domestic appliances,18,13-24 months,2404,26,25-34,no checking account,critical account/other credits existing,561,540+,Auto-approve,0.0707,0,76.48
+278,radio/television,12,1-12 months,1262,49,45-59,... < 100 DM,existing credits paid back duly till now,533,520-539,Refer to review,0.1682,0,95.52
+279,radio/television,6,1-12 months,4611,32,25-34,no checking account,existing credits paid back duly till now,549,540+,Auto-approve,0.1054,1,218.7
+280,domestic appliances,24,13-24 months,1901,29,25-34,no checking account,existing credits paid back duly till now,541,540+,Auto-approve,0.1343,0,114.89
+281,car (used),15,13-24 months,3368,23,<25,no checking account,critical account/other credits existing,609,540+,Auto-approve,0.0142,0,21.52
+282,radio/television,12,1-12 months,1574,50,45-59,no checking account,existing credits paid back duly till now,537,520-539,Refer to review,0.1523,0,107.87
+283,domestic appliances,18,13-24 months,1445,49,45-59,... >= 200 DM / salary for at least 1 year,all credits at this bank paid back duly,517,500-519,Auto-decline,0.2632,0,171.15
+284,radio/television,15,13-24 months,1520,63,60+,no checking account,critical account/other credits existing,590,540+,Auto-approve,0.0278,0,19.02
+285,car (new),24,13-24 months,3878,37,35-44,0 <= ... < 200 DM,critical account/other credits existing,486,480-499,Auto-decline,0.5127,0,894.71
+286,car (new),47,37+ months,10722,35,35-44,... < 100 DM,existing credits paid back duly till now,455,<480,Auto-decline,0.7502,0,3619.64
+287,car (used),48,37+ months,4788,26,25-34,... < 100 DM,existing credits paid back duly till now,487,480-499,Auto-decline,0.5021,0,1081.82
+288,furniture/equipment,48,37+ months,7582,31,25-34,0 <= ... < 200 DM,delay in paying off in the past,423,<480,Auto-decline,0.9027,0,3079.92
+289,domestic appliances,12,1-12 months,1092,49,45-59,0 <= ... < 200 DM,existing credits paid back duly till now,516,500-519,Auto-decline,0.2664,0,130.91
+290,domestic appliances,24,13-24 months,1024,48,45-59,... < 100 DM,delay in paying off in the past,475,<480,Auto-decline,0.6023,1,277.54
+291,others,12,1-12 months,1076,26,25-34,no checking account,existing credits paid back duly till now,549,540+,Auto-approve,0.1046,0,50.65
+292,car (used),36,25-36 months,9398,28,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,487,480-499,Auto-decline,0.4971,1,2102.29
+293,car (used),24,13-24 months,6419,44,35-44,... < 100 DM,critical account/other credits existing,518,500-519,Auto-decline,0.2567,0,741.49
+294,car (used),42,37+ months,4796,56,45-59,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,515,500-519,Auto-decline,0.2728,0,588.76
+295,others,48,37+ months,7629,46,45-59,no checking account,critical account/other credits existing,532,520-539,Refer to review,0.176,0,604.22
+296,radio/television,48,37+ months,9960,26,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,472,<480,Auto-decline,0.6319,1,2832.18
+297,car (used),12,1-12 months,4675,20,<25,no checking account,existing credits paid back duly till now,573,540+,Auto-approve,0.049,0,103.08
+298,car (new),10,1-12 months,1287,45,45-59,no checking account,existing credits paid back duly till now,534,520-539,Refer to review,0.1624,0,94.05
+299,radio/television,18,13-24 months,2515,43,35-44,no checking account,existing credits paid back duly till now,532,520-539,Refer to review,0.1741,0,197.04
+300,radio/television,21,13-24 months,2745,32,25-34,0 <= ... < 200 DM,critical account/other credits existing,545,540+,Auto-approve,0.1183,0,146.13
+301,car (new),6,1-12 months,672,54,45-59,no checking account,existing credits paid back duly till now,530,520-539,Refer to review,0.1836,0,55.52
+302,domestic appliances,36,25-36 months,3804,42,35-44,0 <= ... < 200 DM,no credits taken/all credits paid back duly,463,<480,Auto-decline,0.6999,1,1198.09
+303,car (new),24,13-24 months,1344,37,35-44,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,549,540+,Auto-approve,0.106,1,64.11
+304,car (new),10,1-12 months,1038,49,45-59,... < 100 DM,critical account/other credits existing,501,500-519,Auto-decline,0.3859,0,180.25
+305,car (new),48,37+ months,10127,44,35-44,no checking account,critical account/other credits existing,529,520-539,Refer to review,0.1888,1,860.39
+306,radio/television,6,1-12 months,1543,33,25-34,no checking account,existing credits paid back duly till now,575,540+,Auto-approve,0.0458,0,31.8
+307,car (used),30,25-36 months,4811,24,<25,no checking account,existing credits paid back duly till now,567,540+,Auto-approve,0.0588,0,127.3
+308,domestic appliances,12,1-12 months,727,33,25-34,... < 100 DM,existing credits paid back duly till now,494,480-499,Auto-decline,0.443,1,144.93
+309,radio/television,8,1-12 months,1237,24,<25,0 <= ... < 200 DM,existing credits paid back duly till now,511,500-519,Auto-decline,0.3024,1,168.33
+310,car (new),9,1-12 months,276,22,<25,0 <= ... < 200 DM,existing credits paid back duly till now,488,480-499,Auto-decline,0.4885,0,60.67
+311,furniture/equipment,48,37+ months,5381,40,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,419,<480,Auto-decline,0.9138,0,2212.72
+312,radio/television,24,13-24 months,5511,25,25-34,no checking account,existing credits paid back duly till now,511,500-519,Auto-decline,0.3056,0,757.87
+313,radio/television,24,13-24 months,3749,26,25-34,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,508,500-519,Auto-decline,0.3299,0,556.56
+314,car (new),12,1-12 months,685,25,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,514,500-519,Auto-decline,0.284,1,87.54
+315,car (new),4,1-12 months,1494,29,25-34,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,535,520-539,Refer to review,0.1608,0,108.11
+316,radio/television,36,25-36 months,2746,31,25-34,... < 100 DM,all credits at this bank paid back duly,458,<480,Auto-decline,0.735,1,908.24
+317,radio/television,12,1-12 months,708,38,35-44,... < 100 DM,existing credits paid back duly till now,504,500-519,Auto-decline,0.3607,0,114.92
+318,radio/television,24,13-24 months,4351,48,45-59,0 <= ... < 200 DM,existing credits paid back duly till now,519,500-519,Auto-decline,0.2508,0,491.05
+319,retraining,12,1-12 months,701,32,25-34,no checking account,critical account/other credits existing,529,520-539,Refer to review,0.1913,0,60.35
+320,radio/television,15,13-24 months,3643,27,25-34,... < 100 DM,delay in paying off in the past,499,480-499,Auto-decline,0.3976,0,651.81
+321,car (new),30,25-36 months,4249,28,25-34,0 <= ... < 200 DM,critical account/other credits existing,497,480-499,Auto-decline,0.4193,1,801.72
+322,domestic appliances,24,13-24 months,1938,32,25-34,... < 100 DM,existing credits paid back duly till now,487,480-499,Auto-decline,0.5036,1,439.19
+323,car (used),24,13-24 months,2910,34,25-34,... < 100 DM,existing credits paid back duly till now,511,500-519,Auto-decline,0.3065,0,401.36
+324,radio/television,18,13-24 months,2659,28,25-34,... < 100 DM,existing credits paid back duly till now,514,500-519,Auto-decline,0.2851,0,341.14
+325,car (new),18,13-24 months,1028,36,35-44,no checking account,critical account/other credits existing,538,520-539,Refer to review,0.1445,0,66.85
+326,car (new),8,1-12 months,3398,39,35-44,... < 100 DM,critical account/other credits existing,524,520-539,Refer to review,0.2151,0,328.91
+327,radio/television,12,1-12 months,5801,49,45-59,no checking account,critical account/other credits existing,571,540+,Auto-approve,0.0524,0,136.79
+328,car (new),24,13-24 months,1525,34,25-34,no checking account,existing credits paid back duly till now,565,540+,Auto-approve,0.0641,0,43.99
+329,domestic appliances,36,25-36 months,4473,31,25-34,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,513,500-519,Auto-decline,0.2867,0,577.08
+330,domestic appliances,6,1-12 months,1068,28,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,514,500-519,Auto-decline,0.2844,0,136.68
+331,car (used),24,13-24 months,6615,75,60+,... < 100 DM,critical account/other credits existing,494,480-499,Auto-decline,0.4401,0,1310.07
+332,retraining,18,13-24 months,1864,30,25-34,no checking account,critical account/other credits existing,540,540+,Auto-approve,0.1379,1,115.67
+333,car (new),60,37+ months,7408,24,<25,0 <= ... < 200 DM,existing credits paid back duly till now,449,<480,Auto-decline,0.7881,1,2627.21
+334,car (used),48,37+ months,11590,24,<25,no checking account,critical account/other credits existing,534,520-539,Refer to review,0.1628,1,849.08
+335,radio/television,24,13-24 months,4110,23,<25,... < 100 DM,no credits taken/all credits paid back duly,438,<480,Auto-decline,0.8477,1,1567.82
+336,radio/television,6,1-12 months,3384,44,35-44,... < 100 DM,critical account/other credits existing,514,500-519,Auto-decline,0.2847,1,433.54
+337,domestic appliances,13,13-24 months,2101,23,<25,0 <= ... < 200 DM,existing credits paid back duly till now,520,520-539,Refer to review,0.243,0,229.74
+338,repairs,15,13-24 months,1275,24,<25,... < 100 DM,existing credits paid back duly till now,494,480-499,Auto-decline,0.4417,1,253.43
+339,radio/television,24,13-24 months,4169,28,25-34,... < 100 DM,existing credits paid back duly till now,483,480-499,Auto-decline,0.5328,0,999.56
+340,radio/television,10,1-12 months,1521,31,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,501,500-519,Auto-decline,0.3846,0,263.24
+341,retraining,24,13-24 months,5743,24,<25,0 <= ... < 200 DM,critical account/other credits existing,468,<480,Auto-decline,0.6587,0,1702.31
+342,radio/television,21,13-24 months,3599,26,25-34,... < 100 DM,existing credits paid back duly till now,494,480-499,Auto-decline,0.441,0,714.22
+343,domestic appliances,18,13-24 months,3213,25,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,512,500-519,Auto-decline,0.2961,0,428.12
+344,others,18,13-24 months,4439,33,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,482,480-499,Auto-decline,0.5465,0,1091.66
+345,car (new),10,1-12 months,3949,37,35-44,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,536,520-539,Refer to review,0.1563,0,277.75
+346,domestic appliances,15,13-24 months,1459,43,35-44,no checking account,critical account/other credits existing,579,540+,Auto-approve,0.0404,0,26.52
+347,domestic appliances,13,13-24 months,882,23,<25,0 <= ... < 200 DM,critical account/other credits existing,523,520-539,Refer to review,0.2266,0,89.94
+348,domestic appliances,24,13-24 months,3758,23,<25,0 <= ... < 200 DM,existing credits paid back duly till now,504,500-519,Auto-decline,0.3597,0,608.29
+349,others,6,1-12 months,1743,34,25-34,no checking account,delay in paying off in the past,553,540+,Auto-approve,0.0912,0,71.53
+350,retraining,9,1-12 months,1136,32,25-34,0 <= ... < 200 DM,critical account/other credits existing,532,520-539,Refer to review,0.1719,1,87.88
+351,repairs,9,1-12 months,1236,23,<25,no checking account,existing credits paid back duly till now,513,500-519,Auto-decline,0.2928,0,162.86
+352,radio/television,9,1-12 months,959,29,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,510,500-519,Auto-decline,0.3135,1,135.29
+353,car (used),18,13-24 months,3229,38,35-44,no checking account,critical account/other credits existing,584,540+,Auto-approve,0.0334,0,48.53
+354,domestic appliances,12,1-12 months,6199,28,25-34,... < 100 DM,no credits taken/all credits paid back duly,471,<480,Auto-decline,0.6322,1,1763.55
+355,retraining,10,1-12 months,727,46,45-59,no checking account,existing credits paid back duly till now,529,520-539,Refer to review,0.1904,0,62.29
+356,car (new),24,13-24 months,1246,23,<25,0 <= ... < 200 DM,existing credits paid back duly till now,459,<480,Auto-decline,0.7272,1,407.74
+357,domestic appliances,12,1-12 months,2331,49,45-59,no checking account,critical account/other credits existing,604,540+,Auto-approve,0.0169,0,17.73
+358,domestic appliances,36,25-36 months,4463,26,25-34,no checking account,delay in paying off in the past,533,520-539,Refer to review,0.1712,1,343.83
+359,domestic appliances,12,1-12 months,776,28,25-34,no checking account,existing credits paid back duly till now,556,540+,Auto-approve,0.0842,0,29.4
+360,radio/television,30,25-36 months,2406,23,<25,... < 100 DM,existing credits paid back duly till now,491,480-499,Auto-decline,0.4708,1,509.74
+361,retraining,18,13-24 months,1239,61,60+,0 <= ... < 200 DM,existing credits paid back duly till now,484,480-499,Auto-decline,0.527,0,293.83
+362,domestic appliances,12,1-12 months,3399,37,35-44,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,570,540+,Auto-approve,0.0534,0,81.68
+363,car (new),12,1-12 months,2247,36,35-44,... >= 200 DM / salary for at least 1 year,delay in paying off in the past,511,500-519,Auto-decline,0.3042,0,307.59
+364,radio/television,6,1-12 months,1766,21,<25,no checking account,existing credits paid back duly till now,559,540+,Auto-approve,0.0762,0,60.56
+365,radio/television,18,13-24 months,2473,25,25-34,... < 100 DM,existing credits paid back duly till now,479,<480,Auto-decline,0.5707,1,635.1
+366,others,12,1-12 months,1542,36,35-44,no checking account,existing credits paid back duly till now,556,540+,Auto-approve,0.0848,0,58.84
+367,car (used),18,13-24 months,3850,27,25-34,no checking account,critical account/other credits existing,582,540+,Auto-approve,0.0364,0,63.06
+368,radio/television,18,13-24 months,3650,22,<25,... < 100 DM,existing credits paid back duly till now,472,<480,Auto-decline,0.627,0,1029.85
+369,radio/television,36,25-36 months,3446,42,35-44,... < 100 DM,existing credits paid back duly till now,470,<480,Auto-decline,0.6413,1,994.46
+370,radio/television,18,13-24 months,3001,40,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,500,500-519,Auto-decline,0.3866,0,522.08
+371,car (new),36,25-36 months,3079,36,35-44,no checking account,existing credits paid back duly till now,537,520-539,Refer to review,0.1495,0,207.14
+372,domestic appliances,18,13-24 months,6070,33,25-34,no checking account,critical account/other credits existing,558,540+,Auto-approve,0.0797,0,217.7
+373,radio/television,10,1-12 months,2146,23,<25,no checking account,critical account/other credits existing,550,540+,Auto-approve,0.1019,0,98.4
+374,car (new),60,37+ months,13756,63,60+,no checking account,critical account/other credits existing,532,520-539,Refer to review,0.1753,0,1085.14
+375,furniture/equipment,60,37+ months,14782,60,60+,0 <= ... < 200 DM,all credits at this bank paid back duly,435,<480,Auto-decline,0.8573,1,5702.67
+376,others,48,37+ months,7685,37,35-44,... < 100 DM,all credits at this bank paid back duly,466,<480,Auto-decline,0.6777,1,2343.66
+377,domestic appliances,18,13-24 months,2320,34,25-34,no checking account,delay in paying off in the past,547,540+,Auto-approve,0.1131,0,118.08
+378,domestic appliances,7,1-12 months,846,36,35-44,no checking account,delay in paying off in the past,566,540+,Auto-approve,0.0612,0,23.3
+379,car (new),36,25-36 months,14318,57,45-59,0 <= ... < 200 DM,existing credits paid back duly till now,450,<480,Auto-decline,0.7848,1,5056.54
+380,car (new),6,1-12 months,362,52,45-59,no checking account,critical account/other credits existing,552,540+,Auto-approve,0.0969,0,15.79
+381,radio/television,20,13-24 months,2212,39,35-44,... < 100 DM,existing credits paid back duly till now,508,500-519,Auto-decline,0.3275,0,325.99
+382,car (used),18,13-24 months,12976,38,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,509,500-519,Auto-decline,0.3161,1,1845.77
+383,car (new),22,13-24 months,1283,25,25-34,no checking account,existing credits paid back duly till now,539,520-539,Refer to review,0.1432,0,82.68
+384,car (new),12,1-12 months,1330,26,25-34,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,506,500-519,Auto-decline,0.34,0,203.49
+385,others,30,25-36 months,4272,26,25-34,no checking account,delay in paying off in the past,530,520-539,Refer to review,0.183,0,351.8
+386,domestic appliances,18,13-24 months,2238,25,25-34,no checking account,critical account/other credits existing,555,540+,Auto-approve,0.0866,0,87.21
+387,domestic appliances,18,13-24 months,1126,21,<25,no checking account,existing credits paid back duly till now,537,520-539,Refer to review,0.1518,0,76.92
+388,radio/television,18,13-24 months,7374,40,35-44,0 <= ... < 200 DM,critical account/other credits existing,484,480-499,Auto-decline,0.526,0,1745.43
+389,others,15,13-24 months,2326,27,25-34,0 <= ... < 200 DM,critical account/other credits existing,551,540+,Auto-approve,0.0978,0,102.37
+390,others,9,1-12 months,1449,27,25-34,no checking account,existing credits paid back duly till now,555,540+,Auto-approve,0.0857,0,55.88
+391,car (new),18,13-24 months,1820,30,25-34,no checking account,existing credits paid back duly till now,539,520-539,Refer to review,0.1432,0,117.28
+392,radio/television,12,1-12 months,983,19,<25,0 <= ... < 200 DM,existing credits paid back duly till now,513,500-519,Auto-decline,0.2887,0,127.71
+393,car (new),36,25-36 months,3249,39,35-44,... < 100 DM,existing credits paid back duly till now,448,<480,Auto-decline,0.794,0,1160.87
+394,domestic appliances,6,1-12 months,1957,31,25-34,... < 100 DM,critical account/other credits existing,526,520-539,Refer to review,0.208,0,183.18
+395,radio/television,9,1-12 months,2406,31,25-34,no checking account,critical account/other credits existing,568,540+,Auto-approve,0.0569,0,61.61
+396,retraining,39,37+ months,11760,32,25-34,0 <= ... < 200 DM,delay in paying off in the past,460,<480,Auto-decline,0.7188,0,3803.89
+397,radio/television,12,1-12 months,2578,55,45-59,... < 100 DM,existing credits paid back duly till now,475,<480,Auto-decline,0.6071,0,704.3
+398,radio/television,36,25-36 months,2348,46,45-59,... < 100 DM,critical account/other credits existing,499,480-499,Auto-decline,0.395,0,417.36
+399,car (new),12,1-12 months,1223,46,45-59,0 <= ... < 200 DM,existing credits paid back duly till now,508,500-519,Auto-decline,0.3275,1,180.24
+400,domestic appliances,24,13-24 months,1516,43,35-44,no checking account,critical account/other credits existing,588,540+,Auto-approve,0.0291,0,19.85
+401,domestic appliances,18,13-24 months,1473,39,35-44,no checking account,existing credits paid back duly till now,546,540+,Auto-approve,0.1136,0,75.3
+402,others,18,13-24 months,1887,28,25-34,0 <= ... < 200 DM,critical account/other credits existing,528,520-539,Refer to review,0.1947,0,165.33
+403,others,24,13-24 months,8648,27,25-34,no checking account,delay in paying off in the past,506,500-519,Auto-decline,0.3444,1,1340.27
+404,car (new),14,13-24 months,802,27,25-34,no checking account,delay in paying off in the past,536,520-539,Refer to review,0.1564,0,56.44
+405,car (new),18,13-24 months,2899,43,35-44,0 <= ... < 200 DM,delay in paying off in the past,499,480-499,Auto-decline,0.395,0,515.3
+406,domestic appliances,24,13-24 months,2039,22,<25,0 <= ... < 200 DM,existing credits paid back duly till now,512,500-519,Auto-decline,0.2989,1,274.26
+407,car (used),24,13-24 months,2197,43,35-44,no checking account,critical account/other credits existing,595,540+,Auto-approve,0.0231,0,22.84
+408,domestic appliances,15,13-24 months,1053,27,25-34,... < 100 DM,existing credits paid back duly till now,501,500-519,Auto-decline,0.3833,0,181.63
+409,domestic appliances,24,13-24 months,3235,26,25-34,no checking account,existing credits paid back duly till now,583,540+,Auto-approve,0.035,0,50.95
+410,car (new),12,1-12 months,939,28,25-34,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,559,540+,Auto-approve,0.0759,1,32.07
+411,domestic appliances,24,13-24 months,1967,20,<25,0 <= ... < 200 DM,existing credits paid back duly till now,509,500-519,Auto-decline,0.317,0,280.59
+412,car (used),33,25-36 months,7253,35,35-44,no checking account,critical account/other credits existing,553,540+,Auto-approve,0.0912,0,297.66
+413,others,12,1-12 months,2292,42,35-44,no checking account,critical account/other credits existing,545,540+,Auto-approve,0.118,1,121.71
+414,car (new),10,1-12 months,1597,40,35-44,no checking account,existing credits paid back duly till now,545,540+,Auto-approve,0.1195,0,85.88
+415,car (new),24,13-24 months,1381,35,35-44,... < 100 DM,existing credits paid back duly till now,496,480-499,Auto-decline,0.4273,1,265.55
+416,car (used),36,25-36 months,5842,35,35-44,no checking account,critical account/other credits existing,552,540+,Auto-approve,0.0964,0,253.43
+417,car (new),12,1-12 months,2579,33,25-34,... < 100 DM,existing credits paid back duly till now,482,480-499,Auto-decline,0.5408,1,627.63
+418,retraining,18,13-24 months,8471,23,<25,... < 100 DM,delay in paying off in the past,473,<480,Auto-decline,0.616,0,2348.16
+419,car (new),21,13-24 months,2782,31,25-34,no checking account,existing credits paid back duly till now,556,540+,Auto-approve,0.0834,0,104.41
+420,car (new),18,13-24 months,1042,33,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,516,500-519,Auto-decline,0.2721,1,127.59
+421,car (new),15,13-24 months,3186,20,<25,no checking account,existing credits paid back duly till now,578,540+,Auto-approve,0.0409,0,58.64
+422,car (used),12,1-12 months,2028,30,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,539,520-539,Refer to review,0.1427,0,130.23
+423,car (new),12,1-12 months,958,47,45-59,0 <= ... < 200 DM,critical account/other credits existing,529,520-539,Refer to review,0.1878,0,80.96
+424,radio/television,21,13-24 months,1591,34,25-34,no checking account,delay in paying off in the past,549,540+,Auto-approve,0.105,0,75.17
+425,radio/television,12,1-12 months,2762,25,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,531,520-539,Refer to review,0.1816,1,225.71
+426,car (used),18,13-24 months,2779,21,<25,0 <= ... < 200 DM,existing credits paid back duly till now,515,500-519,Auto-decline,0.2779,0,347.53
+427,domestic appliances,28,25-36 months,2743,29,25-34,no checking account,critical account/other credits existing,559,540+,Auto-approve,0.0772,0,95.29
+428,domestic appliances,18,13-24 months,1149,46,45-59,no checking account,critical account/other credits existing,590,540+,Auto-approve,0.0278,0,14.37
+429,radio/television,9,1-12 months,1313,20,<25,no checking account,existing credits paid back duly till now,542,540+,Auto-approve,0.1285,0,75.92
+430,education,18,13-24 months,1190,55,45-59,... < 100 DM,critical account/other credits existing,490,480-499,Auto-decline,0.4729,1,253.24
+431,others,5,1-12 months,3448,74,60+,no checking account,existing credits paid back duly till now,561,540+,Auto-approve,0.0725,0,112.49
+432,furniture/equipment,24,13-24 months,11328,29,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,475,<480,Auto-decline,0.6038,1,3077.93
+433,radio/television,6,1-12 months,1872,36,35-44,... < 100 DM,critical account/other credits existing,498,480-499,Auto-decline,0.4098,0,345.22
+434,education,24,13-24 months,2058,33,25-34,no checking account,critical account/other credits existing,540,540+,Auto-approve,0.1367,0,126.6
+435,radio/television,9,1-12 months,2136,25,25-34,... < 100 DM,existing credits paid back duly till now,492,480-499,Auto-decline,0.4569,0,439.17
+436,domestic appliances,12,1-12 months,1484,25,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,547,540+,Auto-approve,0.1114,1,74.39
+437,education,6,1-12 months,660,23,<25,no checking account,existing credits paid back duly till now,573,540+,Auto-approve,0.0488,0,14.49
+438,car (new),24,13-24 months,1287,37,35-44,no checking account,critical account/other credits existing,575,540+,Auto-approve,0.0455,0,26.35
+439,education,42,37+ months,3394,65,60+,... < 100 DM,critical account/other credits existing,466,<480,Auto-decline,0.6778,0,1035.2
+440,others,12,1-12 months,609,26,25-34,... >= 200 DM / salary for at least 1 year,all credits at this bank paid back duly,490,480-499,Auto-decline,0.4716,1,129.24
+441,car (new),12,1-12 months,1884,39,35-44,no checking account,existing credits paid back duly till now,540,540+,Auto-approve,0.1364,0,115.64
+442,radio/television,12,1-12 months,1620,30,25-34,... < 100 DM,existing credits paid back duly till now,499,480-499,Auto-decline,0.3986,0,290.58
+443,furniture/equipment,20,13-24 months,2629,29,25-34,0 <= ... < 200 DM,delay in paying off in the past,470,<480,Auto-decline,0.6421,0,759.64
+444,retraining,12,1-12 months,719,41,35-44,no checking account,existing credits paid back duly till now,534,520-539,Refer to review,0.163,1,52.74
+445,radio/television,48,37+ months,5096,30,25-34,0 <= ... < 200 DM,critical account/other credits existing,493,480-499,Auto-decline,0.4517,1,1035.84
+446,retraining,9,1-12 months,1244,41,35-44,no checking account,critical account/other credits existing,557,540+,Auto-approve,0.082,0,45.9
+447,car (new),36,25-36 months,1842,34,25-34,... < 100 DM,existing credits paid back duly till now,447,<480,Auto-decline,0.7981,1,661.55
+448,domestic appliances,7,1-12 months,2576,35,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,564,540+,Auto-approve,0.0657,0,76.16
+449,radio/television,12,1-12 months,1424,55,45-59,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,562,540+,Auto-approve,0.0701,0,44.92
+450,education,15,13-24 months,1512,61,60+,0 <= ... < 200 DM,delay in paying off in the past,564,540+,Auto-approve,0.0659,1,44.84
+451,car (used),36,25-36 months,11054,30,25-34,no checking account,critical account/other credits existing,556,540+,Auto-approve,0.0841,0,418.34
+452,domestic appliances,6,1-12 months,518,29,25-34,no checking account,existing credits paid back duly till now,557,540+,Auto-approve,0.0815,0,19.0
+453,radio/television,12,1-12 months,2759,34,25-34,no checking account,no credits taken/all credits paid back duly,536,520-539,Refer to review,0.154,0,191.2
+454,car (used),24,13-24 months,2670,35,35-44,no checking account,existing credits paid back duly till now,553,540+,Auto-approve,0.0923,0,110.9
+455,car (new),24,13-24 months,4817,31,25-34,... < 100 DM,existing credits paid back duly till now,490,480-499,Auto-decline,0.4783,1,1036.79
+456,car (used),24,13-24 months,2679,29,25-34,no checking account,existing credits paid back duly till now,536,520-539,Refer to review,0.1569,0,189.15
+457,car (new),11,1-12 months,3905,36,35-44,... < 100 DM,critical account/other credits existing,509,500-519,Auto-decline,0.3181,0,558.98
+458,car (used),12,1-12 months,3386,35,35-44,... < 100 DM,existing credits paid back duly till now,520,520-539,Refer to review,0.2396,1,365.08
+459,repairs,6,1-12 months,343,27,25-34,... < 100 DM,existing credits paid back duly till now,476,<480,Auto-decline,0.5961,0,92.01
+460,domestic appliances,18,13-24 months,4594,32,25-34,no checking account,existing credits paid back duly till now,536,520-539,Refer to review,0.1561,0,322.71
+461,radio/television,36,25-36 months,3620,37,35-44,... < 100 DM,existing credits paid back duly till now,466,<480,Auto-decline,0.6763,0,1101.69
+462,car (new),15,13-24 months,1721,36,35-44,... < 100 DM,existing credits paid back duly till now,496,480-499,Auto-decline,0.4241,0,328.44
+463,radio/television,12,1-12 months,3017,34,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,504,500-519,Auto-decline,0.3543,0,481.02
+464,business,12,1-12 months,754,38,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,563,540+,Auto-approve,0.0663,0,22.5
+465,others,18,13-24 months,1950,34,25-34,no checking account,existing credits paid back duly till now,521,520-539,Refer to review,0.238,0,208.84
+466,car (used),24,13-24 months,2924,63,60+,... < 100 DM,existing credits paid back duly till now,509,500-519,Auto-decline,0.319,0,419.74
+467,domestic appliances,24,13-24 months,1659,29,25-34,... < 100 DM,delay in paying off in the past,497,480-499,Auto-decline,0.4146,1,309.52
+468,domestic appliances,48,37+ months,7238,32,25-34,no checking account,delay in paying off in the past,532,520-539,Refer to review,0.1753,0,570.97
+469,others,33,25-36 months,2764,26,25-34,no checking account,delay in paying off in the past,514,500-519,Auto-decline,0.2827,0,351.62
+470,car (used),24,13-24 months,4679,35,35-44,no checking account,delay in paying off in the past,558,540+,Auto-approve,0.0801,0,168.65
+471,domestic appliances,24,13-24 months,3092,22,<25,0 <= ... < 200 DM,existing credits paid back duly till now,517,500-519,Auto-decline,0.2603,1,362.18
+472,retraining,6,1-12 months,448,23,<25,... < 100 DM,existing credits paid back duly till now,466,<480,Auto-decline,0.6749,1,136.06
+473,car (new),9,1-12 months,654,28,25-34,... < 100 DM,existing credits paid back duly till now,490,480-499,Auto-decline,0.478,1,140.68
+474,business,6,1-12 months,1238,36,35-44,no checking account,existing credits paid back duly till now,585,540+,Auto-approve,0.0329,0,18.33
+475,domestic appliances,18,13-24 months,1245,33,25-34,0 <= ... < 200 DM,critical account/other credits existing,526,520-539,Refer to review,0.2085,1,116.81
+476,radio/television,18,13-24 months,3114,26,25-34,... < 100 DM,no credits taken/all credits paid back duly,448,<480,Auto-decline,0.7938,1,1112.35
+477,car (used),39,37+ months,2569,24,<25,no checking account,existing credits paid back duly till now,548,540+,Auto-approve,0.1082,0,125.08
+478,domestic appliances,24,13-24 months,5152,25,25-34,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,513,500-519,Auto-decline,0.2899,0,672.1
+479,others,12,1-12 months,1037,39,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,515,500-519,Auto-decline,0.279,0,130.2
+480,radio/television,15,13-24 months,1478,44,35-44,... < 100 DM,critical account/other credits existing,521,520-539,Refer to review,0.2374,0,157.89
+481,domestic appliances,12,1-12 months,3573,23,<25,0 <= ... < 200 DM,critical account/other credits existing,550,540+,Auto-approve,0.1008,0,162.07
+482,car (new),24,13-24 months,1201,26,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,475,<480,Auto-decline,0.6038,0,326.32
+483,radio/television,30,25-36 months,3622,57,45-59,... < 100 DM,existing credits paid back duly till now,511,500-519,Auto-decline,0.3045,0,496.3
+484,radio/television,15,13-24 months,960,30,25-34,no checking account,delay in paying off in the past,584,540+,Auto-approve,0.0334,0,14.43
+485,car (new),12,1-12 months,1163,44,35-44,no checking account,critical account/other credits existing,567,540+,Auto-approve,0.0582,0,30.46
+486,car (new),6,1-12 months,1209,47,45-59,0 <= ... < 200 DM,delay in paying off in the past,491,480-499,Auto-decline,0.4645,1,252.71
+487,domestic appliances,12,1-12 months,3077,52,45-59,no checking account,existing credits paid back duly till now,559,540+,Auto-approve,0.077,0,106.62
+488,car (new),24,13-24 months,3757,62,60+,no checking account,existing credits paid back duly till now,518,500-519,Auto-decline,0.2551,0,431.28
+489,car (new),10,1-12 months,1418,35,35-44,no checking account,existing credits paid back duly till now,534,520-539,Refer to review,0.1668,0,106.44
+490,car (new),6,1-12 months,3518,26,25-34,no checking account,existing credits paid back duly till now,569,540+,Auto-approve,0.0558,0,88.34
+491,domestic appliances,12,1-12 months,1934,26,25-34,no checking account,critical account/other credits existing,591,540+,Auto-approve,0.0266,0,23.15
+492,others,27,25-36 months,8318,42,35-44,0 <= ... < 200 DM,no credits taken/all credits paid back duly,460,<480,Auto-decline,0.7207,1,2697.65
+493,domestic appliances,6,1-12 months,1237,27,25-34,no checking account,critical account/other credits existing,581,540+,Auto-approve,0.0378,0,21.04
+494,domestic appliances,6,1-12 months,368,38,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,536,520-539,Refer to review,0.1532,0,25.37
+495,car (new),12,1-12 months,2122,39,35-44,... < 100 DM,critical account/other credits existing,498,480-499,Auto-decline,0.4052,0,386.93
+496,radio/television,24,13-24 months,2996,20,<25,... < 100 DM,existing credits paid back duly till now,516,500-519,Auto-decline,0.2707,1,364.96
+497,radio/television,36,25-36 months,9034,29,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,439,<480,Auto-decline,0.8413,1,3420.14
+498,radio/television,24,13-24 months,1585,40,35-44,no checking account,critical account/other credits existing,556,540+,Auto-approve,0.0835,0,59.56
+499,domestic appliances,18,13-24 months,1301,32,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,509,500-519,Auto-decline,0.3181,0,186.23
+500,car (new),6,1-12 months,1323,28,25-34,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,550,540+,Auto-approve,0.1014,0,60.37
+501,car (new),24,13-24 months,3123,27,25-34,... < 100 DM,existing credits paid back duly till now,462,<480,Auto-decline,0.7015,1,985.85
+502,car (used),36,25-36 months,5493,42,35-44,... < 100 DM,existing credits paid back duly till now,481,480-499,Auto-decline,0.5525,0,1365.7
+503,domestic appliances,9,1-12 months,1126,49,45-59,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,563,540+,Auto-approve,0.0662,0,33.54
+504,domestic appliances,24,13-24 months,1216,38,35-44,0 <= ... < 200 DM,critical account/other credits existing,498,480-499,Auto-decline,0.4042,1,221.18
+505,car (new),24,13-24 months,1207,24,<25,... < 100 DM,existing credits paid back duly till now,457,<480,Auto-decline,0.7427,1,403.4
+506,car (new),10,1-12 months,1309,27,25-34,no checking account,existing credits paid back duly till now,580,540+,Auto-approve,0.0391,1,23.03
+507,car (used),15,13-24 months,2360,36,35-44,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,590,540+,Auto-approve,0.0271,0,28.78
+508,car (new),15,13-24 months,6850,34,25-34,0 <= ... < 200 DM,all credits at this bank paid back duly,487,480-499,Auto-decline,0.5026,1,1549.26
+509,domestic appliances,24,13-24 months,1413,28,25-34,no checking account,existing credits paid back duly till now,543,540+,Auto-approve,0.1265,0,80.44
+510,car (used),39,37+ months,8588,45,45-59,no checking account,existing credits paid back duly till now,527,520-539,Refer to review,0.2004,0,774.47
+511,car (new),12,1-12 months,759,26,25-34,... < 100 DM,existing credits paid back duly till now,505,500-519,Auto-decline,0.3467,1,118.42
+512,car (used),36,25-36 months,4686,32,25-34,no checking account,existing credits paid back duly till now,523,520-539,Refer to review,0.2227,0,469.61
+513,others,15,13-24 months,2687,26,25-34,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,529,520-539,Refer to review,0.1912,0,231.19
+514,domestic appliances,12,1-12 months,585,20,<25,0 <= ... < 200 DM,delay in paying off in the past,487,480-499,Auto-decline,0.5003,0,131.7
+515,car (new),24,13-24 months,2255,54,45-59,no checking account,existing credits paid back duly till now,531,520-539,Refer to review,0.1771,0,179.71
+516,car (new),6,1-12 months,609,37,35-44,... < 100 DM,critical account/other credits existing,514,500-519,Auto-decline,0.2844,0,77.94
+517,car (new),6,1-12 months,1361,40,35-44,... < 100 DM,critical account/other credits existing,516,500-519,Auto-decline,0.2697,0,165.18
+518,radio/television,36,25-36 months,7127,23,<25,no checking account,critical account/other credits existing,512,500-519,Auto-decline,0.2963,1,950.28
+519,car (new),6,1-12 months,1203,43,35-44,... < 100 DM,existing credits paid back duly till now,500,500-519,Auto-decline,0.3875,0,209.77
+520,domestic appliances,6,1-12 months,700,36,35-44,no checking account,critical account/other credits existing,584,540+,Auto-approve,0.0336,0,10.58
+521,education,24,13-24 months,5507,44,35-44,no checking account,critical account/other credits existing,535,520-539,Refer to review,0.1586,0,393.03
+522,domestic appliances,18,13-24 months,3190,24,<25,... < 100 DM,existing credits paid back duly till now,512,500-519,Auto-decline,0.2992,1,429.5
+523,radio/television,48,37+ months,7119,53,45-59,... < 100 DM,no credits taken/all credits paid back duly,436,<480,Auto-decline,0.854,1,2735.83
+524,car (used),24,13-24 months,3488,23,<25,no checking account,existing credits paid back duly till now,573,540+,Auto-approve,0.0489,0,76.75
+525,domestic appliances,18,13-24 months,1113,26,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,501,500-519,Auto-decline,0.3828,0,191.73
+526,car (used),26,25-36 months,7966,30,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,489,480-499,Auto-decline,0.4799,0,1720.3
+527,retraining,15,13-24 months,1532,31,25-34,no checking account,critical account/other credits existing,548,540+,Auto-approve,0.1079,0,74.39
+528,domestic appliances,4,1-12 months,1503,42,35-44,no checking account,critical account/other credits existing,576,540+,Auto-approve,0.0441,0,29.83
+529,domestic appliances,36,25-36 months,2302,31,25-34,... < 100 DM,existing credits paid back duly till now,474,<480,Auto-decline,0.61,1,631.9
+530,car (new),6,1-12 months,662,41,35-44,... < 100 DM,existing credits paid back duly till now,483,480-499,Auto-decline,0.5357,0,159.59
+531,retraining,36,25-36 months,2273,32,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,482,480-499,Auto-decline,0.5463,0,558.78
+532,car (new),15,13-24 months,2631,28,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,515,500-519,Auto-decline,0.2733,1,323.57
+533,car (used),12,1-12 months,1503,41,35-44,no checking account,delay in paying off in the past,555,540+,Auto-approve,0.0878,0,59.38
+534,domestic appliances,24,13-24 months,1311,26,25-34,no checking account,existing credits paid back duly till now,558,540+,Auto-approve,0.0792,0,46.72
+535,domestic appliances,24,13-24 months,3105,25,25-34,no checking account,existing credits paid back duly till now,562,540+,Auto-approve,0.0686,0,95.85
+536,retraining,21,13-24 months,2319,33,25-34,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,517,500-519,Auto-decline,0.263,1,274.45
+537,car (new),6,1-12 months,1374,75,60+,... < 100 DM,existing credits paid back duly till now,498,480-499,Auto-decline,0.4071,0,251.71
+538,radio/television,18,13-24 months,3612,37,35-44,0 <= ... < 200 DM,critical account/other credits existing,521,520-539,Refer to review,0.2377,0,386.36
+539,car (new),48,37+ months,7763,42,35-44,... < 100 DM,existing credits paid back duly till now,433,<480,Auto-decline,0.8656,1,3023.84
+540,radio/television,18,13-24 months,3049,45,45-59,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,498,480-499,Auto-decline,0.4036,0,553.76
+541,domestic appliances,12,1-12 months,1534,23,<25,0 <= ... < 200 DM,existing credits paid back duly till now,518,500-519,Auto-decline,0.2532,1,174.78
+542,car (new),24,13-24 months,2032,60,60+,no checking account,delay in paying off in the past,506,500-519,Auto-decline,0.341,0,311.81
+543,radio/television,30,25-36 months,6350,31,25-34,... < 100 DM,existing credits paid back duly till now,502,500-519,Auto-decline,0.3775,1,1078.71
+544,radio/television,18,13-24 months,2864,34,25-34,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,535,520-539,Refer to review,0.1599,1,206.08
+545,car (new),12,1-12 months,1255,61,60+,no checking account,critical account/other credits existing,549,540+,Auto-approve,0.1057,0,59.69
+546,car (new),24,13-24 months,1333,43,35-44,... < 100 DM,delay in paying off in the past,462,<480,Auto-decline,0.7028,1,421.57
+547,car (new),24,13-24 months,2022,37,35-44,no checking account,critical account/other credits existing,539,520-539,Refer to review,0.143,0,130.12
+548,domestic appliances,24,13-24 months,1552,32,25-34,no checking account,existing credits paid back duly till now,549,540+,Auto-approve,0.1063,0,74.24
+549,domestic appliances,12,1-12 months,626,24,<25,... < 100 DM,all credits at this bank paid back duly,481,480-499,Auto-decline,0.5493,1,154.74
+550,car (used),48,37+ months,8858,35,35-44,no checking account,critical account/other credits existing,562,540+,Auto-approve,0.0704,0,280.62
+551,education,12,1-12 months,996,23,<25,no checking account,critical account/other credits existing,587,540+,Auto-approve,0.0306,0,13.71
+552,domestic appliances,6,1-12 months,1750,45,45-59,no checking account,all credits at this bank paid back duly,554,540+,Auto-approve,0.0907,0,71.43
+553,domestic appliances,48,37+ months,6999,34,25-34,... < 100 DM,existing credits paid back duly till now,514,500-519,Auto-decline,0.283,1,891.32
+554,car (new),12,1-12 months,1995,27,25-34,0 <= ... < 200 DM,critical account/other credits existing,500,500-519,Auto-decline,0.3943,0,353.98
+555,retraining,9,1-12 months,1199,67,60+,0 <= ... < 200 DM,existing credits paid back duly till now,495,480-499,Auto-decline,0.4313,0,232.71
+556,domestic appliances,12,1-12 months,1331,22,<25,0 <= ... < 200 DM,existing credits paid back duly till now,503,500-519,Auto-decline,0.3664,1,219.46
+557,car (new),18,13-24 months,2278,28,25-34,0 <= ... < 200 DM,no credits taken/all credits paid back duly,464,<480,Auto-decline,0.687,1,704.24
+558,car (new),21,13-24 months,5003,29,25-34,no checking account,no credits taken/all credits paid back duly,503,500-519,Auto-decline,0.3622,1,815.44
+559,radio/television,24,13-24 months,3552,27,25-34,... < 100 DM,all credits at this bank paid back duly,478,<480,Auto-decline,0.5759,1,920.52
+560,radio/television,18,13-24 months,1928,31,25-34,0 <= ... < 200 DM,critical account/other credits existing,515,500-519,Auto-decline,0.2758,1,239.28
+561,car (used),24,13-24 months,2964,49,45-59,... < 100 DM,existing credits paid back duly till now,504,500-519,Auto-decline,0.3587,0,478.43
+562,domestic appliances,24,13-24 months,1546,24,<25,... < 100 DM,all credits at this bank paid back duly,482,480-499,Auto-decline,0.5469,1,380.48
+563,domestic appliances,6,1-12 months,683,29,25-34,... >= 200 DM / salary for at least 1 year,delay in paying off in the past,533,520-539,Refer to review,0.167,0,51.33
+564,car (new),36,25-36 months,12389,37,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,489,480-499,Auto-decline,0.4859,1,2708.92
+565,others,24,13-24 months,4712,37,35-44,0 <= ... < 200 DM,delay in paying off in the past,493,480-499,Auto-decline,0.4455,0,944.64
+566,domestic appliances,24,13-24 months,1553,23,<25,0 <= ... < 200 DM,delay in paying off in the past,507,500-519,Auto-decline,0.3378,0,236.07
+567,car (new),12,1-12 months,1372,36,35-44,... < 100 DM,existing credits paid back duly till now,511,500-519,Auto-decline,0.307,1,189.54
+568,domestic appliances,24,13-24 months,2578,34,25-34,no checking account,critical account/other credits existing,599,540+,Auto-approve,0.02,0,23.2
+569,domestic appliances,48,37+ months,3979,41,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,532,520-539,Refer to review,0.1749,0,313.17
+570,domestic appliances,48,37+ months,6758,31,25-34,... < 100 DM,existing credits paid back duly till now,483,480-499,Auto-decline,0.5383,1,1637.02
+571,radio/television,24,13-24 months,3234,23,<25,... < 100 DM,existing credits paid back duly till now,464,<480,Auto-decline,0.689,1,1002.7
+572,domestic appliances,30,25-36 months,5954,38,35-44,no checking account,critical account/other credits existing,544,540+,Auto-approve,0.1219,0,326.61
+573,car (used),24,13-24 months,5433,26,25-34,no checking account,existing credits paid back duly till now,570,540+,Auto-approve,0.0542,0,132.51
+574,others,15,13-24 months,806,22,<25,... < 100 DM,existing credits paid back duly till now,495,480-499,Auto-decline,0.4329,0,157.01
+575,domestic appliances,9,1-12 months,1082,27,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,516,500-519,Auto-decline,0.272,0,132.44
+576,radio/television,15,13-24 months,2788,24,<25,no checking account,critical account/other credits existing,539,520-539,Refer to review,0.1411,0,177.02
+577,domestic appliances,12,1-12 months,2930,27,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,530,520-539,Refer to review,0.186,0,245.24
+578,retraining,24,13-24 months,1927,33,25-34,no checking account,critical account/other credits existing,555,540+,Auto-approve,0.0879,0,76.22
+579,car (new),36,25-36 months,2820,27,25-34,0 <= ... < 200 DM,critical account/other credits existing,478,<480,Auto-decline,0.5766,1,731.71
+580,business,24,13-24 months,937,27,25-34,no checking account,existing credits paid back duly till now,534,520-539,Refer to review,0.1646,0,69.4
+581,car (new),18,13-24 months,1056,30,25-34,0 <= ... < 200 DM,critical account/other credits existing,518,500-519,Auto-decline,0.2575,1,122.36
+582,car (new),12,1-12 months,3124,49,45-59,0 <= ... < 200 DM,critical account/other credits existing,503,500-519,Auto-decline,0.3687,0,518.32
+583,radio/television,9,1-12 months,1388,26,25-34,no checking account,existing credits paid back duly till now,540,540+,Auto-approve,0.139,0,86.82
+584,education,36,25-36 months,2384,33,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,461,<480,Auto-decline,0.7093,1,760.94
+585,car (new),12,1-12 months,2133,52,45-59,no checking account,existing credits paid back duly till now,540,540+,Auto-approve,0.1377,0,132.17
+586,radio/television,18,13-24 months,2039,20,<25,... < 100 DM,existing credits paid back duly till now,481,480-499,Auto-decline,0.5531,1,507.5
+587,car (new),9,1-12 months,2799,36,35-44,... < 100 DM,critical account/other credits existing,498,480-499,Auto-decline,0.4052,0,510.37
+588,radio/television,12,1-12 months,1289,21,<25,... < 100 DM,existing credits paid back duly till now,523,520-539,Refer to review,0.2221,0,128.83
+589,repairs,18,13-24 months,1217,47,45-59,... < 100 DM,existing credits paid back duly till now,486,480-499,Auto-decline,0.5068,1,277.55
+590,radio/television,12,1-12 months,2246,60,60+,... < 100 DM,critical account/other credits existing,521,520-539,Refer to review,0.2332,1,235.7
+591,domestic appliances,12,1-12 months,385,58,45-59,... < 100 DM,critical account/other credits existing,532,520-539,Refer to review,0.1758,0,30.46
+592,car (new),24,13-24 months,1965,42,35-44,0 <= ... < 200 DM,delay in paying off in the past,494,480-499,Auto-decline,0.4389,0,388.1
+593,others,21,13-24 months,1572,36,35-44,no checking account,existing credits paid back duly till now,549,540+,Auto-approve,0.1055,0,74.63
+594,car (new),24,13-24 months,2718,20,<25,0 <= ... < 200 DM,existing credits paid back duly till now,481,480-499,Auto-decline,0.5523,1,675.52
+595,furniture/equipment,24,13-24 months,1358,40,35-44,... < 100 DM,all credits at this bank paid back duly,470,<480,Auto-decline,0.6452,1,394.28
+596,car (new),6,1-12 months,931,32,25-34,0 <= ... < 200 DM,all credits at this bank paid back duly,469,<480,Auto-decline,0.6541,1,274.04
+597,car (new),24,13-24 months,1442,23,<25,... < 100 DM,existing credits paid back duly till now,485,480-499,Auto-decline,0.5216,1,338.47
+598,others,24,13-24 months,4241,36,35-44,0 <= ... < 200 DM,no credits taken/all credits paid back duly,482,480-499,Auto-decline,0.5404,1,1031.33
+599,car (new),18,13-24 months,2775,31,25-34,no checking account,critical account/other credits existing,551,540+,Auto-approve,0.0989,1,123.5
+600,others,24,13-24 months,3863,32,25-34,no checking account,delay in paying off in the past,526,520-539,Refer to review,0.2074,0,360.53
+601,domestic appliances,7,1-12 months,2329,45,45-59,0 <= ... < 200 DM,existing credits paid back duly till now,523,520-539,Refer to review,0.2229,0,233.61
+602,radio/television,9,1-12 months,918,30,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,499,480-499,Auto-decline,0.3967,1,163.88
+603,retraining,24,13-24 months,1837,34,25-34,0 <= ... < 200 DM,all credits at this bank paid back duly,453,<480,Auto-decline,0.7653,1,632.64
+604,radio/television,36,25-36 months,3349,28,25-34,no checking account,existing credits paid back duly till now,513,500-519,Auto-decline,0.2931,1,441.72
+605,radio/television,10,1-12 months,1275,23,<25,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,520,520-539,Refer to review,0.2399,0,137.64
+606,radio/television,24,13-24 months,2828,22,<25,... < 100 DM,all credits at this bank paid back duly,479,<480,Auto-decline,0.5724,0,728.44
+607,others,24,13-24 months,4526,74,60+,no checking account,critical account/other credits existing,557,540+,Auto-approve,0.0819,0,166.81
+608,domestic appliances,36,25-36 months,2671,50,45-59,0 <= ... < 200 DM,existing credits paid back duly till now,478,<480,Auto-decline,0.5797,1,696.77
+609,domestic appliances,18,13-24 months,2051,33,25-34,no checking account,existing credits paid back duly till now,536,520-539,Refer to review,0.154,0,142.13
+610,car (used),15,13-24 months,1300,45,45-59,no checking account,existing credits paid back duly till now,574,540+,Auto-approve,0.0462,0,27.03
+611,repairs,12,1-12 months,741,22,<25,... < 100 DM,existing credits paid back duly till now,491,480-499,Auto-decline,0.4664,1,155.52
+612,car (new),10,1-12 months,1240,48,45-59,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,526,520-539,Refer to review,0.2076,1,115.84
+613,domestic appliances,21,13-24 months,3357,29,25-34,... < 100 DM,existing credits paid back duly till now,501,500-519,Auto-decline,0.3824,0,577.67
+614,car (used),24,13-24 months,3632,22,<25,... < 100 DM,all credits at this bank paid back duly,475,<480,Auto-decline,0.6006,0,981.62
+615,radio/television,18,13-24 months,1808,22,<25,no checking account,delay in paying off in the past,549,540+,Auto-approve,0.105,1,85.43
+616,others,48,37+ months,12204,48,45-59,0 <= ... < 200 DM,no credits taken/all credits paid back duly,460,<480,Auto-decline,0.7222,0,3966.18
+617,domestic appliances,60,37+ months,9157,27,25-34,0 <= ... < 200 DM,delay in paying off in the past,503,500-519,Auto-decline,0.3623,0,1492.91
+618,car (new),6,1-12 months,3676,37,35-44,... < 100 DM,critical account/other credits existing,499,480-499,Auto-decline,0.3944,0,652.42
+619,radio/television,30,25-36 months,3441,21,<25,0 <= ... < 200 DM,existing credits paid back duly till now,483,480-499,Auto-decline,0.5327,1,824.86
+620,car (new),12,1-12 months,640,49,45-59,no checking account,existing credits paid back duly till now,529,520-539,Refer to review,0.1895,0,54.58
+621,others,21,13-24 months,3652,27,25-34,0 <= ... < 200 DM,critical account/other credits existing,515,500-519,Auto-decline,0.2734,0,449.31
+622,car (new),18,13-24 months,1530,32,25-34,no checking account,critical account/other credits existing,539,520-539,Refer to review,0.1433,1,98.66
+623,others,48,37+ months,3914,38,35-44,no checking account,existing credits paid back duly till now,533,520-539,Refer to review,0.1711,1,301.36
+624,radio/television,12,1-12 months,1858,22,<25,... < 100 DM,existing credits paid back duly till now,479,<480,Auto-decline,0.5689,0,475.66
+625,domestic appliances,18,13-24 months,2600,65,60+,... < 100 DM,existing credits paid back duly till now,476,<480,Auto-decline,0.5948,1,695.92
+626,domestic appliances,15,13-24 months,1979,35,35-44,no checking account,existing credits paid back duly till now,584,540+,Auto-approve,0.0331,0,29.48
+627,radio/television,6,1-12 months,2116,41,35-44,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,531,520-539,Refer to review,0.1808,0,172.16
+628,car (new),9,1-12 months,1437,29,25-34,0 <= ... < 200 DM,all credits at this bank paid back duly,495,480-499,Auto-decline,0.4345,1,280.97
+629,radio/television,42,37+ months,4042,36,35-44,no checking account,critical account/other credits existing,542,540+,Auto-approve,0.1285,0,233.73
+630,retraining,9,1-12 months,3832,64,60+,no checking account,existing credits paid back duly till now,566,540+,Auto-approve,0.062,0,106.91
+631,domestic appliances,24,13-24 months,3660,28,25-34,... < 100 DM,existing credits paid back duly till now,507,500-519,Auto-decline,0.3306,0,544.5
+632,radio/television,18,13-24 months,1553,44,35-44,... < 100 DM,all credits at this bank paid back duly,454,<480,Auto-decline,0.7622,1,532.66
+633,domestic appliances,15,13-24 months,1444,23,<25,0 <= ... < 200 DM,existing credits paid back duly till now,544,540+,Auto-approve,0.1236,0,80.32
+634,radio/television,9,1-12 months,1980,19,<25,no checking account,existing credits paid back duly till now,534,520-539,Refer to review,0.1647,1,146.75
+635,car (new),24,13-24 months,1355,25,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,497,480-499,Auto-decline,0.4111,1,250.67
+636,retraining,12,1-12 months,1393,47,45-59,no checking account,existing credits paid back duly till now,518,500-519,Auto-decline,0.256,0,160.47
+637,domestic appliances,24,13-24 months,1376,28,25-34,no checking account,existing credits paid back duly till now,578,540+,Auto-approve,0.0406,0,25.14
+638,domestic appliances,60,37+ months,15653,21,<25,no checking account,delay in paying off in the past,541,540+,Auto-approve,0.1356,0,955.15
+639,domestic appliances,12,1-12 months,1493,34,25-34,no checking account,existing credits paid back duly till now,546,540+,Auto-approve,0.116,0,77.93
+640,domestic appliances,42,37+ months,4370,26,25-34,... < 100 DM,delay in paying off in the past,494,480-499,Auto-decline,0.4404,1,866.05
+641,retraining,18,13-24 months,750,27,25-34,... < 100 DM,existing credits paid back duly till now,463,<480,Auto-decline,0.6965,1,235.07
+642,education,15,13-24 months,1308,38,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,504,500-519,Auto-decline,0.3575,0,210.42
+643,retraining,15,13-24 months,4623,40,35-44,no checking account,existing credits paid back duly till now,561,540+,Auto-approve,0.0718,1,149.37
+644,domestic appliances,24,13-24 months,1851,33,25-34,no checking account,critical account/other credits existing,569,540+,Auto-approve,0.0544,0,45.31
+645,domestic appliances,18,13-24 months,1880,32,25-34,... < 100 DM,critical account/other credits existing,521,520-539,Refer to review,0.2383,0,201.6
+646,others,36,25-36 months,7980,27,25-34,no checking account,delay in paying off in the past,498,480-499,Auto-decline,0.4042,1,1451.48
+647,radio/television,30,25-36 months,4583,32,25-34,... < 100 DM,no credits taken/all credits paid back duly,460,<480,Auto-decline,0.7217,0,1488.4
+648,car (new),12,1-12 months,1386,26,25-34,no checking account,existing credits paid back duly till now,579,540+,Auto-approve,0.0402,1,25.07
+649,car (new),24,13-24 months,947,38,35-44,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,487,480-499,Auto-decline,0.4968,1,211.71
+650,retraining,12,1-12 months,684,40,35-44,... < 100 DM,existing credits paid back duly till now,483,480-499,Auto-decline,0.5391,1,165.93
+651,retraining,48,37+ months,7476,50,45-59,... < 100 DM,existing credits paid back duly till now,437,<480,Auto-decline,0.8507,0,2861.92
+652,radio/television,12,1-12 months,1922,37,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,507,500-519,Auto-decline,0.3338,1,288.7
+653,car (new),24,13-24 months,2303,45,45-59,... < 100 DM,existing credits paid back duly till now,472,<480,Auto-decline,0.6267,1,649.48
+654,car (new),36,25-36 months,8086,42,35-44,0 <= ... < 200 DM,delay in paying off in the past,483,480-499,Auto-decline,0.5338,1,1942.34
+655,car (used),24,13-24 months,2346,35,35-44,no checking account,critical account/other credits existing,576,540+,Auto-approve,0.044,0,46.45
+656,car (new),14,13-24 months,3973,22,<25,... < 100 DM,existing credits paid back duly till now,492,480-499,Auto-decline,0.4572,0,817.41
+657,car (new),12,1-12 months,888,41,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,498,480-499,Auto-decline,0.406,1,162.24
+658,domestic appliances,48,37+ months,10222,37,35-44,no checking account,existing credits paid back duly till now,536,520-539,Refer to review,0.1538,0,707.46
+659,others,30,25-36 months,4221,28,25-34,0 <= ... < 200 DM,no credits taken/all credits paid back duly,468,<480,Auto-decline,0.6571,0,1248.13
+660,radio/television,18,13-24 months,6361,41,35-44,0 <= ... < 200 DM,critical account/other credits existing,509,500-519,Auto-decline,0.317,0,907.4
+661,domestic appliances,12,1-12 months,1297,23,<25,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,545,540+,Auto-approve,0.1189,0,69.4
+662,car (new),12,1-12 months,900,23,<25,... < 100 DM,existing credits paid back duly till now,510,500-519,Auto-decline,0.3086,1,124.98
+663,radio/television,21,13-24 months,2241,50,45-59,no checking account,existing credits paid back duly till now,545,540+,Auto-approve,0.117,0,117.99
+664,radio/television,6,1-12 months,1050,35,35-44,0 <= ... < 200 DM,delay in paying off in the past,490,480-499,Auto-decline,0.4729,0,223.45
+665,retraining,6,1-12 months,1047,50,45-59,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,516,500-519,Auto-decline,0.2705,0,127.45
+666,furniture/equipment,24,13-24 months,6314,27,25-34,no checking account,critical account/other credits existing,485,480-499,Auto-decline,0.5152,0,1463.84
+667,radio/television,30,25-36 months,3496,34,25-34,0 <= ... < 200 DM,all credits at this bank paid back duly,491,480-499,Auto-decline,0.4623,0,727.29
+668,others,48,37+ months,3609,27,25-34,no checking account,all credits at this bank paid back duly,486,480-499,Auto-decline,0.5084,0,825.67
+669,car (new),12,1-12 months,4843,43,35-44,... < 100 DM,critical account/other credits existing,490,480-499,Auto-decline,0.4747,1,1034.54
+670,domestic appliances,30,25-36 months,3017,47,45-59,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,545,540+,Auto-approve,0.1174,0,159.39
+671,others,24,13-24 months,4139,27,25-34,no checking account,critical account/other credits existing,553,540+,Auto-approve,0.0932,0,173.59
+672,others,36,25-36 months,5742,31,25-34,no checking account,existing credits paid back duly till now,515,500-519,Auto-decline,0.2727,0,704.63
+673,car (new),60,37+ months,10366,42,35-44,no checking account,existing credits paid back duly till now,514,500-519,Auto-decline,0.2818,0,1314.51
+674,car (new),6,1-12 months,2080,24,<25,no checking account,critical account/other credits existing,589,540+,Auto-approve,0.0287,0,26.86
+675,others,21,13-24 months,2580,41,35-44,no checking account,delay in paying off in the past,531,520-539,Refer to review,0.1808,1,209.91
+676,domestic appliances,30,25-36 months,4530,26,25-34,no checking account,critical account/other credits existing,564,540+,Auto-approve,0.0645,0,131.48
+677,radio/television,24,13-24 months,5150,33,25-34,no checking account,critical account/other credits existing,544,540+,Auto-approve,0.1221,0,282.97
+678,domestic appliances,72,37+ months,5595,24,<25,0 <= ... < 200 DM,existing credits paid back duly till now,487,480-499,Auto-decline,0.5053,1,1272.22
+679,domestic appliances,24,13-24 months,2384,64,60+,... < 100 DM,existing credits paid back duly till now,489,480-499,Auto-decline,0.4875,0,522.99
+680,domestic appliances,18,13-24 months,1453,26,25-34,no checking account,existing credits paid back duly till now,541,540+,Auto-approve,0.1345,0,87.94
+681,retraining,6,1-12 months,1538,56,45-59,no checking account,existing credits paid back duly till now,511,500-519,Auto-decline,0.3032,0,209.84
+682,domestic appliances,12,1-12 months,2279,37,35-44,no checking account,existing credits paid back duly till now,572,540+,Auto-approve,0.0502,0,51.48
+683,domestic appliances,15,13-24 months,1478,33,25-34,no checking account,delay in paying off in the past,557,540+,Auto-approve,0.0806,0,53.61
+684,domestic appliances,24,13-24 months,5103,47,45-59,no checking account,critical account/other credits existing,534,520-539,Refer to review,0.1636,0,375.68
+685,others,36,25-36 months,9857,31,25-34,0 <= ... < 200 DM,delay in paying off in the past,479,<480,Auto-decline,0.5721,0,2537.64
+686,car (new),60,37+ months,6527,34,25-34,no checking account,existing credits paid back duly till now,495,480-499,Auto-decline,0.43,0,1262.97
+687,domestic appliances,10,1-12 months,1347,27,25-34,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,577,540+,Auto-approve,0.0429,0,26.0
+688,car (new),36,25-36 months,2862,30,25-34,0 <= ... < 200 DM,delay in paying off in the past,466,<480,Auto-decline,0.6784,0,873.71
+689,domestic appliances,9,1-12 months,2753,35,35-44,no checking account,existing credits paid back duly till now,546,540+,Auto-approve,0.1163,0,144.08
+690,car (new),12,1-12 months,3651,31,25-34,... < 100 DM,existing credits paid back duly till now,512,500-519,Auto-decline,0.2937,0,482.53
+691,radio/television,15,13-24 months,975,25,25-34,... < 100 DM,critical account/other credits existing,521,520-539,Refer to review,0.2358,0,103.46
+692,education,15,13-24 months,2631,25,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,495,480-499,Auto-decline,0.4336,0,513.36
+693,domestic appliances,24,13-24 months,2896,29,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,498,480-499,Auto-decline,0.408,0,531.71
+694,car (new),6,1-12 months,4716,44,35-44,... < 100 DM,critical account/other credits existing,528,520-539,Refer to review,0.1943,0,412.34
+695,domestic appliances,24,13-24 months,2284,28,25-34,no checking account,existing credits paid back duly till now,550,540+,Auto-approve,0.1012,0,104.01
+696,car (used),6,1-12 months,1236,50,45-59,no checking account,existing credits paid back duly till now,602,540+,Auto-approve,0.0184,0,10.23
+697,domestic appliances,12,1-12 months,1103,29,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,531,520-539,Refer to review,0.1804,0,89.54
+698,car (new),12,1-12 months,926,38,35-44,no checking account,critical account/other credits existing,556,540+,Auto-approve,0.0847,0,35.29
+699,domestic appliances,18,13-24 months,1800,24,<25,no checking account,critical account/other credits existing,560,540+,Auto-approve,0.0749,0,60.67
+700,retraining,15,13-24 months,1905,40,35-44,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,515,500-519,Auto-decline,0.275,0,235.74
+701,radio/television,12,1-12 months,1123,29,25-34,no checking account,existing credits paid back duly till now,571,540+,Auto-approve,0.0511,1,25.82
+702,car (used),48,37+ months,6331,46,45-59,... < 100 DM,critical account/other credits existing,488,480-499,Auto-decline,0.4904,1,1397.13
+703,domestic appliances,24,13-24 months,1377,47,45-59,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,539,520-539,Refer to review,0.1411,0,87.43
+704,others,30,25-36 months,2503,41,35-44,0 <= ... < 200 DM,delay in paying off in the past,482,480-499,Auto-decline,0.5431,0,611.72
+705,others,27,25-36 months,2528,32,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,475,<480,Auto-decline,0.6038,0,686.88
+706,car (new),15,13-24 months,5324,35,35-44,no checking account,existing credits paid back duly till now,540,540+,Auto-approve,0.1365,0,327.03
+707,car (new),48,37+ months,6560,24,<25,0 <= ... < 200 DM,existing credits paid back duly till now,487,480-499,Auto-decline,0.5046,1,1489.58
+708,radio/television,12,1-12 months,2969,25,25-34,0 <= ... < 200 DM,no credits taken/all credits paid back duly,472,<480,Auto-decline,0.6256,1,835.83
+709,domestic appliances,9,1-12 months,1206,25,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,527,520-539,Refer to review,0.2011,0,109.14
+710,domestic appliances,9,1-12 months,2118,37,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,524,520-539,Refer to review,0.2179,0,207.68
+711,domestic appliances,18,13-24 months,629,32,25-34,no checking account,critical account/other credits existing,571,540+,Auto-approve,0.0515,0,14.58
+712,retraining,6,1-12 months,1198,35,35-44,... < 100 DM,all credits at this bank paid back duly,469,<480,Auto-decline,0.654,1,352.57
+713,car (used),21,13-24 months,2476,46,45-59,no checking account,existing credits paid back duly till now,586,540+,Auto-approve,0.0318,0,35.43
+714,domestic appliances,9,1-12 months,1138,25,25-34,... < 100 DM,critical account/other credits existing,524,520-539,Refer to review,0.2198,0,112.56
+715,car (new),60,37+ months,14027,27,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,472,<480,Auto-decline,0.6241,1,3939.41
+716,car (used),30,25-36 months,7596,63,60+,no checking account,critical account/other credits existing,582,540+,Auto-approve,0.0357,0,122.03
+717,domestic appliances,30,25-36 months,3077,40,35-44,no checking account,critical account/other credits existing,585,540+,Auto-approve,0.0328,0,45.42
+718,domestic appliances,18,13-24 months,1505,32,25-34,no checking account,existing credits paid back duly till now,535,520-539,Refer to review,0.1604,0,108.63
+719,domestic appliances,24,13-24 months,3148,31,25-34,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,559,540+,Auto-approve,0.0775,0,109.79
+720,car (used),20,13-24 months,6148,31,25-34,0 <= ... < 200 DM,no credits taken/all credits paid back duly,474,<480,Auto-decline,0.6123,0,1693.99
+721,domestic appliances,9,1-12 months,1337,34,25-34,... >= 200 DM / salary for at least 1 year,no credits taken/all credits paid back duly,509,500-519,Auto-decline,0.32,1,192.53
+722,retraining,6,1-12 months,433,24,<25,0 <= ... < 200 DM,all credits at this bank paid back duly,460,<480,Auto-decline,0.7176,1,139.82
+723,car (new),12,1-12 months,1228,24,<25,... < 100 DM,existing credits paid back duly till now,487,480-499,Auto-decline,0.4997,1,276.13
+724,domestic appliances,9,1-12 months,790,66,60+,0 <= ... < 200 DM,existing credits paid back duly till now,542,540+,Auto-approve,0.13,0,46.22
+725,car (new),27,25-36 months,2570,21,<25,no checking account,existing credits paid back duly till now,528,520-539,Refer to review,0.1931,1,223.32
+726,car (new),6,1-12 months,250,41,35-44,no checking account,critical account/other credits existing,584,540+,Auto-approve,0.0333,0,3.75
+727,domestic appliances,15,13-24 months,1316,47,45-59,no checking account,critical account/other credits existing,606,540+,Auto-approve,0.0159,0,9.42
+728,domestic appliances,18,13-24 months,1882,25,25-34,... < 100 DM,existing credits paid back duly till now,477,<480,Auto-decline,0.5885,1,498.4
+729,others,48,37+ months,6416,59,45-59,0 <= ... < 200 DM,all credits at this bank paid back duly,432,<480,Auto-decline,0.8698,1,2511.29
+730,others,24,13-24 months,1275,36,35-44,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,564,540+,Auto-approve,0.0642,0,36.83
+731,domestic appliances,24,13-24 months,6403,33,25-34,0 <= ... < 200 DM,delay in paying off in the past,493,480-499,Auto-decline,0.4486,0,1292.57
+732,domestic appliances,24,13-24 months,1987,21,<25,... < 100 DM,existing credits paid back duly till now,507,500-519,Auto-decline,0.3373,1,301.6
+733,domestic appliances,8,1-12 months,760,44,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,547,540+,Auto-approve,0.1109,0,37.93
+734,car (used),24,13-24 months,2603,28,25-34,no checking account,existing credits paid back duly till now,570,540+,Auto-approve,0.0542,0,63.49
+735,car (new),4,1-12 months,3380,37,35-44,no checking account,critical account/other credits existing,584,540+,Auto-approve,0.0337,0,51.26
+736,repairs,36,25-36 months,3990,29,25-34,0 <= ... < 200 DM,all credits at this bank paid back duly,441,<480,Auto-decline,0.8312,0,1492.42
+737,car (used),24,13-24 months,11560,23,<25,0 <= ... < 200 DM,existing credits paid back duly till now,514,500-519,Auto-decline,0.2831,1,1472.69
+738,car (new),18,13-24 months,4380,35,35-44,... < 100 DM,existing credits paid back duly till now,475,<480,Auto-decline,0.6062,0,1194.82
+739,car (new),6,1-12 months,6761,45,45-59,no checking account,critical account/other credits existing,553,540+,Auto-approve,0.0922,0,280.51
+740,others,30,25-36 months,4280,26,25-34,0 <= ... < 200 DM,no credits taken/all credits paid back duly,471,<480,Auto-decline,0.6337,1,1220.51
+741,car (new),24,13-24 months,2325,32,25-34,... < 100 DM,all credits at this bank paid back duly,457,<480,Auto-decline,0.7407,0,774.96
+742,domestic appliances,10,1-12 months,1048,23,<25,0 <= ... < 200 DM,all credits at this bank paid back duly,483,480-499,Auto-decline,0.5318,0,250.8
+743,domestic appliances,21,13-24 months,3160,41,35-44,no checking account,existing credits paid back duly till now,566,540+,Auto-approve,0.0617,0,87.74
+744,radio/television,24,13-24 months,2483,22,<25,... < 100 DM,all credits at this bank paid back duly,483,480-499,Auto-decline,0.5324,0,594.88
+745,radio/television,39,37+ months,14179,30,25-34,... < 100 DM,critical account/other credits existing,504,500-519,Auto-decline,0.3592,0,2291.89
+746,others,13,13-24 months,1797,28,25-34,... < 100 DM,critical account/other credits existing,493,480-499,Auto-decline,0.449,0,363.08
+747,car (new),15,13-24 months,2511,23,<25,... < 100 DM,existing credits paid back duly till now,480,480-499,Auto-decline,0.5629,0,636.05
+748,car (new),12,1-12 months,1274,37,35-44,... < 100 DM,existing credits paid back duly till now,487,480-499,Auto-decline,0.5016,1,287.57
+749,car (used),21,13-24 months,5248,26,25-34,no checking account,existing credits paid back duly till now,573,540+,Auto-approve,0.0484,0,114.3
+750,car (used),15,13-24 months,3029,33,25-34,no checking account,existing credits paid back duly till now,585,540+,Auto-approve,0.0325,0,44.3
+751,radio/television,6,1-12 months,428,49,45-59,... < 100 DM,existing credits paid back duly till now,504,500-519,Auto-decline,0.3593,0,69.2
+752,car (new),18,13-24 months,976,23,<25,... < 100 DM,existing credits paid back duly till now,469,<480,Auto-decline,0.6559,1,288.07
+753,others,12,1-12 months,841,23,<25,0 <= ... < 200 DM,existing credits paid back duly till now,513,500-519,Auto-decline,0.2929,0,110.85
+754,domestic appliances,30,25-36 months,5771,25,25-34,no checking account,critical account/other credits existing,554,540+,Auto-approve,0.0899,0,233.47
+755,education,12,1-12 months,1555,55,45-59,no checking account,delay in paying off in the past,572,540+,Auto-approve,0.0497,1,34.78
+756,car (new),24,13-24 months,1285,32,25-34,... < 100 DM,existing credits paid back duly till now,495,480-499,Auto-decline,0.434,1,250.96
+757,car (new),6,1-12 months,1299,74,60+,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,539,520-539,Refer to review,0.1427,0,83.42
+758,domestic appliances,15,13-24 months,1271,39,35-44,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,584,540+,Auto-approve,0.0339,1,19.39
+759,car (new),24,13-24 months,1393,31,25-34,no checking account,existing credits paid back duly till now,542,540+,Auto-approve,0.1317,0,82.56
+760,car (new),12,1-12 months,691,35,35-44,... < 100 DM,critical account/other credits existing,502,500-519,Auto-decline,0.3755,1,116.76
+761,car (new),15,13-24 months,5045,59,45-59,no checking account,critical account/other credits existing,581,540+,Auto-approve,0.0373,0,84.68
+762,radio/television,18,13-24 months,2124,24,<25,... < 100 DM,critical account/other credits existing,505,500-519,Auto-decline,0.352,1,336.44
+763,domestic appliances,12,1-12 months,2214,24,<25,... < 100 DM,existing credits paid back duly till now,504,500-519,Auto-decline,0.3538,0,352.49
+764,car (new),21,13-24 months,12680,30,25-34,no checking account,critical account/other credits existing,545,540+,Auto-approve,0.1194,1,681.3
+765,car (new),24,13-24 months,2463,27,25-34,no checking account,critical account/other credits existing,546,540+,Auto-approve,0.1143,0,126.68
+766,domestic appliances,12,1-12 months,1155,40,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,519,500-519,Auto-decline,0.25,0,129.94
+767,radio/television,30,25-36 months,3108,31,25-34,... < 100 DM,existing credits paid back duly till now,483,480-499,Auto-decline,0.5392,1,754.13
+768,car (used),10,1-12 months,2901,31,25-34,no checking account,existing credits paid back duly till now,583,540+,Auto-approve,0.0349,0,45.56
+769,radio/television,12,1-12 months,3617,28,25-34,0 <= ... < 200 DM,critical account/other credits existing,527,520-539,Refer to review,0.2009,0,326.99
+770,domestic appliances,12,1-12 months,1655,63,60+,no checking account,critical account/other credits existing,596,540+,Auto-approve,0.0224,0,16.68
+771,car (used),24,13-24 months,2812,26,25-34,... < 100 DM,existing credits paid back duly till now,525,520-539,Refer to review,0.2104,0,266.24
+772,retraining,36,25-36 months,8065,25,25-34,... < 100 DM,critical account/other credits existing,459,<480,Auto-decline,0.7272,1,2639.19
+773,car (used),21,13-24 months,3275,36,35-44,no checking account,critical account/other credits existing,587,540+,Auto-approve,0.0303,0,44.65
+774,domestic appliances,24,13-24 months,2223,52,45-59,no checking account,critical account/other credits existing,552,540+,Auto-approve,0.0953,0,95.33
+775,car (new),12,1-12 months,1480,66,60+,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,530,520-539,Refer to review,0.1854,0,123.48
+776,car (new),24,13-24 months,1371,25,25-34,... < 100 DM,existing credits paid back duly till now,490,480-499,Auto-decline,0.4764,1,293.91
+777,car (new),36,25-36 months,3535,37,35-44,no checking account,critical account/other credits existing,544,540+,Auto-approve,0.1237,0,196.78
+778,domestic appliances,18,13-24 months,3509,25,25-34,... < 100 DM,existing credits paid back duly till now,514,500-519,Auto-decline,0.2816,0,444.66
+779,car (used),36,25-36 months,5711,38,35-44,no checking account,critical account/other credits existing,567,540+,Auto-approve,0.0587,0,150.86
+780,education,18,13-24 months,3872,67,60+,0 <= ... < 200 DM,existing credits paid back duly till now,480,480-499,Auto-decline,0.56,0,975.74
+781,domestic appliances,39,37+ months,4933,25,25-34,0 <= ... < 200 DM,critical account/other credits existing,556,540+,Auto-approve,0.0846,1,187.8
+782,car (new),24,13-24 months,1940,60,60+,no checking account,critical account/other credits existing,579,540+,Auto-approve,0.0393,0,34.31
+783,business,12,1-12 months,1410,31,25-34,0 <= ... < 200 DM,no credits taken/all credits paid back duly,534,520-539,Refer to review,0.1622,0,102.92
+784,car (new),12,1-12 months,836,23,<25,0 <= ... < 200 DM,existing credits paid back duly till now,488,480-499,Auto-decline,0.4921,1,185.13
+785,car (used),20,13-24 months,6468,60,60+,0 <= ... < 200 DM,existing credits paid back duly till now,517,500-519,Auto-decline,0.2605,0,758.21
+786,others,18,13-24 months,1941,35,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,507,500-519,Auto-decline,0.3381,0,295.31
+787,domestic appliances,22,13-24 months,2675,40,35-44,no checking account,existing credits paid back duly till now,578,540+,Auto-approve,0.0412,0,49.59
+788,car (used),48,37+ months,2751,38,35-44,no checking account,critical account/other credits existing,570,540+,Auto-approve,0.0533,0,65.98
+789,retraining,48,37+ months,6224,50,45-59,0 <= ... < 200 DM,delay in paying off in the past,447,<480,Auto-decline,0.799,1,2237.84
+790,retraining,40,37+ months,5998,27,25-34,... < 100 DM,critical account/other credits existing,443,<480,Auto-decline,0.8242,1,2224.6
+791,others,21,13-24 months,1188,39,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,504,500-519,Auto-decline,0.3558,1,190.21
+792,car (used),24,13-24 months,6313,41,35-44,no checking account,existing credits paid back duly till now,571,540+,Auto-approve,0.0522,0,148.29
+793,radio/television,6,1-12 months,1221,27,25-34,no checking account,critical account/other credits existing,573,540+,Auto-approve,0.0489,0,26.87
+794,radio/television,24,13-24 months,2892,51,45-59,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,514,500-519,Auto-decline,0.282,0,366.99
+795,radio/television,24,13-24 months,3062,32,25-34,no checking account,existing credits paid back duly till now,546,540+,Auto-approve,0.1146,0,157.91
+796,radio/television,9,1-12 months,2301,22,<25,no checking account,existing credits paid back duly till now,536,520-539,Refer to review,0.1535,0,158.94
+797,car (used),18,13-24 months,7511,51,45-59,... < 100 DM,existing credits paid back duly till now,525,520-539,Refer to review,0.2117,1,715.54
+798,radio/television,12,1-12 months,1258,22,<25,no checking account,critical account/other credits existing,546,540+,Auto-approve,0.1154,0,65.33
+799,car (new),24,13-24 months,717,54,45-59,no checking account,delay in paying off in the past,546,540+,Auto-approve,0.1142,0,36.85
+800,car (new),9,1-12 months,1549,35,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,506,500-519,Auto-decline,0.3417,0,238.18
+801,retraining,24,13-24 months,1597,54,45-59,no checking account,critical account/other credits existing,520,520-539,Refer to review,0.2429,0,174.56
+802,domestic appliances,18,13-24 months,1795,48,45-59,0 <= ... < 200 DM,critical account/other credits existing,554,540+,Auto-approve,0.0893,0,72.13
+803,radio/television,20,13-24 months,4272,24,<25,... < 100 DM,critical account/other credits existing,512,500-519,Auto-decline,0.2954,0,567.88
+804,domestic appliances,12,1-12 months,976,35,35-44,no checking account,critical account/other credits existing,594,540+,Auto-approve,0.0241,0,10.58
+805,car (new),12,1-12 months,7472,24,<25,0 <= ... < 200 DM,existing credits paid back duly till now,514,500-519,Auto-decline,0.2861,0,961.98
+806,car (new),36,25-36 months,9271,24,<25,... < 100 DM,existing credits paid back duly till now,476,<480,Auto-decline,0.5939,1,2477.72
+807,domestic appliances,6,1-12 months,590,26,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,521,520-539,Refer to review,0.2371,0,62.95
+808,domestic appliances,12,1-12 months,930,65,60+,no checking account,critical account/other credits existing,596,540+,Auto-approve,0.0228,0,9.54
+809,car (used),42,37+ months,9283,55,45-59,0 <= ... < 200 DM,all credits at this bank paid back duly,444,<480,Auto-decline,0.8167,0,3411.64
+810,car (new),15,13-24 months,1778,26,25-34,0 <= ... < 200 DM,no credits taken/all credits paid back duly,482,480-499,Auto-decline,0.547,1,437.65
+811,others,8,1-12 months,907,26,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,496,480-499,Auto-decline,0.4239,0,173.01
+812,domestic appliances,6,1-12 months,484,28,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,526,520-539,Refer to review,0.2038,0,44.39
+813,car (used),36,25-36 months,9629,24,<25,... < 100 DM,critical account/other credits existing,500,500-519,Auto-decline,0.3885,1,1683.39
+814,repairs,48,37+ months,3051,54,45-59,... < 100 DM,existing credits paid back duly till now,471,<480,Auto-decline,0.6327,1,868.67
+815,car (new),48,37+ months,3931,46,45-59,... < 100 DM,existing credits paid back duly till now,463,<480,Auto-decline,0.6991,1,1236.67
+816,car (new),36,25-36 months,7432,54,45-59,0 <= ... < 200 DM,delay in paying off in the past,459,<480,Auto-decline,0.7229,0,2417.67
+817,repairs,6,1-12 months,1338,62,60+,no checking account,existing credits paid back duly till now,549,540+,Auto-approve,0.1047,0,63.04
+818,domestic appliances,6,1-12 months,1554,24,<25,no checking account,critical account/other credits existing,582,540+,Auto-approve,0.0357,0,24.97
+819,furniture/equipment,36,25-36 months,15857,43,35-44,... < 100 DM,existing credits paid back duly till now,440,<480,Auto-decline,0.8369,0,5971.83
+820,domestic appliances,18,13-24 months,1345,26,25-34,... < 100 DM,existing credits paid back duly till now,491,480-499,Auto-decline,0.4671,1,282.71
+821,car (new),12,1-12 months,1101,27,25-34,no checking account,existing credits paid back duly till now,550,540+,Auto-approve,0.1028,0,50.93
+822,domestic appliances,12,1-12 months,3016,24,<25,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,538,520-539,Refer to review,0.1454,0,197.34
+823,radio/television,36,25-36 months,2712,41,35-44,... < 100 DM,existing credits paid back duly till now,453,<480,Auto-decline,0.7681,1,937.39
+824,car (new),8,1-12 months,731,47,45-59,... < 100 DM,critical account/other credits existing,505,500-519,Auto-decline,0.3496,0,115.0
+825,radio/television,18,13-24 months,3780,35,35-44,no checking account,critical account/other credits existing,548,540+,Auto-approve,0.1065,0,181.16
+826,car (new),21,13-24 months,1602,30,25-34,... < 100 DM,critical account/other credits existing,492,480-499,Auto-decline,0.458,0,330.17
+827,car (new),18,13-24 months,3966,33,25-34,... < 100 DM,critical account/other credits existing,504,500-519,Auto-decline,0.3553,1,634.1
+828,others,18,13-24 months,4165,36,35-44,no checking account,no credits taken/all credits paid back duly,496,480-499,Auto-decline,0.421,1,789.06
+829,car (used),36,25-36 months,8335,47,45-59,... < 100 DM,existing credits paid back duly till now,496,480-499,Auto-decline,0.4211,1,1579.44
+830,others,48,37+ months,6681,38,35-44,0 <= ... < 200 DM,delay in paying off in the past,457,<480,Auto-decline,0.7372,0,2216.35
+831,others,24,13-24 months,2375,44,35-44,no checking account,delay in paying off in the past,539,520-539,Refer to review,0.1414,0,151.12
+832,car (new),18,13-24 months,1216,23,<25,... < 100 DM,existing credits paid back duly till now,453,<480,Auto-decline,0.7673,1,419.87
+833,others,45,37+ months,11816,29,25-34,... < 100 DM,no credits taken/all credits paid back duly,434,<480,Auto-decline,0.8621,1,4583.96
+834,domestic appliances,24,13-24 months,5084,42,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,523,520-539,Refer to review,0.2254,0,515.67
+835,domestic appliances,15,13-24 months,2327,25,25-34,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,538,520-539,Refer to review,0.1457,1,152.57
+836,car (new),12,1-12 months,1082,48,45-59,... < 100 DM,no credits taken/all credits paid back duly,455,<480,Auto-decline,0.7508,1,365.56
+837,domestic appliances,12,1-12 months,886,21,<25,no checking account,existing credits paid back duly till now,575,540+,Auto-approve,0.0457,0,18.22
+838,radio/television,4,1-12 months,601,23,<25,no checking account,existing credits paid back duly till now,530,520-539,Refer to review,0.1834,0,49.6
+839,car (used),24,13-24 months,2957,63,60+,... < 100 DM,critical account/other credits existing,518,500-519,Auto-decline,0.2529,0,336.52
+840,domestic appliances,24,13-24 months,2611,46,45-59,no checking account,critical account/other credits existing,554,540+,Auto-approve,0.0905,0,106.33
+841,radio/television,36,25-36 months,5179,29,25-34,... < 100 DM,existing credits paid back duly till now,458,<480,Auto-decline,0.7357,1,1714.59
+842,car (used),21,13-24 months,2993,28,25-34,no checking account,delay in paying off in the past,554,540+,Auto-approve,0.0908,0,122.29
+843,education,18,13-24 months,1943,23,<25,no checking account,existing credits paid back duly till now,519,500-519,Auto-decline,0.246,1,215.09
+844,others,24,13-24 months,1559,50,45-59,no checking account,all credits at this bank paid back duly,508,500-519,Auto-decline,0.3273,0,229.62
+845,radio/television,18,13-24 months,3422,47,45-59,no checking account,existing credits paid back duly till now,531,520-539,Refer to review,0.1788,0,275.33
+846,radio/television,21,13-24 months,3976,35,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,535,520-539,Refer to review,0.1593,0,285.02
+847,car (new),18,13-24 months,6761,68,60+,no checking account,existing credits paid back duly till now,534,520-539,Refer to review,0.1628,1,495.31
+848,car (new),24,13-24 months,1249,28,25-34,no checking account,existing credits paid back duly till now,509,500-519,Auto-decline,0.3163,0,177.78
+849,domestic appliances,9,1-12 months,1364,59,45-59,... < 100 DM,existing credits paid back duly till now,532,520-539,Refer to review,0.1746,0,107.17
+850,domestic appliances,12,1-12 months,709,57,45-59,... < 100 DM,existing credits paid back duly till now,508,500-519,Auto-decline,0.3271,1,104.36
+851,car (new),20,13-24 months,2235,33,25-34,... < 100 DM,critical account/other credits existing,497,480-499,Auto-decline,0.412,1,414.37
+852,car (used),24,13-24 months,4042,43,35-44,no checking account,critical account/other credits existing,601,540+,Auto-approve,0.0191,0,34.74
+853,domestic appliances,15,13-24 months,1471,35,35-44,no checking account,critical account/other credits existing,560,540+,Auto-approve,0.0744,0,49.25
+854,car (new),18,13-24 months,1442,32,25-34,... < 100 DM,all credits at this bank paid back duly,461,<480,Auto-decline,0.7097,1,460.52
+855,car (new),36,25-36 months,10875,45,45-59,no checking account,delay in paying off in the past,509,500-519,Auto-decline,0.32,0,1566.0
+856,car (new),24,13-24 months,1474,33,25-34,no checking account,existing credits paid back duly till now,515,500-519,Auto-decline,0.2738,0,181.61
+857,business,10,1-12 months,894,40,35-44,no checking account,existing credits paid back duly till now,579,540+,Auto-approve,0.0397,0,15.97
+858,radio/television,15,13-24 months,3343,28,25-34,no checking account,critical account/other credits existing,551,540+,Auto-approve,0.0995,0,149.68
+859,car (new),15,13-24 months,3959,29,25-34,... < 100 DM,existing credits paid back duly till now,509,500-519,Auto-decline,0.3196,1,569.38
+860,car (new),9,1-12 months,3577,26,25-34,no checking account,existing credits paid back duly till now,542,540+,Auto-approve,0.1297,0,208.77
+861,car (used),24,13-24 months,5804,27,25-34,no checking account,critical account/other credits existing,574,540+,Auto-approve,0.0474,0,123.8
+862,others,18,13-24 months,2169,28,25-34,no checking account,delay in paying off in the past,528,520-539,Refer to review,0.1927,1,188.08
+863,domestic appliances,24,13-24 months,2439,35,35-44,... < 100 DM,existing credits paid back duly till now,490,480-499,Auto-decline,0.4721,1,518.15
+864,radio/television,27,25-36 months,4526,32,25-34,no checking account,critical account/other credits existing,552,540+,Auto-approve,0.0954,0,194.3
+865,radio/television,10,1-12 months,2210,25,25-34,no checking account,existing credits paid back duly till now,552,540+,Auto-approve,0.0964,1,95.87
+866,radio/television,15,13-24 months,2221,20,<25,no checking account,existing credits paid back duly till now,556,540+,Auto-approve,0.0851,0,85.05
+867,domestic appliances,18,13-24 months,2389,27,25-34,... < 100 DM,existing credits paid back duly till now,476,<480,Auto-decline,0.5942,0,638.79
+868,radio/television,12,1-12 months,3331,42,35-44,no checking account,critical account/other credits existing,541,540+,Auto-approve,0.1354,0,202.96
+869,others,36,25-36 months,7409,37,35-44,no checking account,existing credits paid back duly till now,530,520-539,Refer to review,0.1852,0,617.47
+870,radio/television,12,1-12 months,652,24,<25,... < 100 DM,existing credits paid back duly till now,486,480-499,Auto-decline,0.5131,0,150.54
+871,radio/television,36,25-36 months,7678,40,35-44,no checking account,delay in paying off in the past,529,520-539,Refer to review,0.1876,0,648.18
+872,car (new),6,1-12 months,1343,46,45-59,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,550,540+,Auto-approve,0.1011,0,61.1
+873,others,24,13-24 months,1382,26,25-34,... < 100 DM,critical account/other credits existing,506,500-519,Auto-decline,0.3391,0,210.89
+874,repairs,15,13-24 months,874,24,<25,no checking account,existing credits paid back duly till now,551,540+,Auto-approve,0.0997,0,39.21
+875,radio/television,12,1-12 months,3590,29,25-34,... < 100 DM,existing credits paid back duly till now,481,480-499,Auto-decline,0.5502,0,888.85
+876,car (new),11,1-12 months,1322,40,35-44,0 <= ... < 200 DM,critical account/other credits existing,551,540+,Auto-approve,0.0988,0,58.78
+877,domestic appliances,18,13-24 months,1940,36,35-44,... < 100 DM,all credits at this bank paid back duly,427,<480,Auto-decline,0.8903,0,777.23
+878,domestic appliances,36,25-36 months,3595,28,25-34,no checking account,existing credits paid back duly till now,525,520-539,Refer to review,0.2113,0,341.83
+879,car (new),9,1-12 months,1422,27,25-34,... < 100 DM,existing credits paid back duly till now,471,<480,Auto-decline,0.64,1,409.54
+880,domestic appliances,30,25-36 months,6742,36,35-44,no checking account,critical account/other credits existing,577,540+,Auto-approve,0.0427,0,129.55
+881,car (used),24,13-24 months,7814,38,35-44,no checking account,existing credits paid back duly till now,549,540+,Auto-approve,0.1039,0,365.34
+882,car (used),24,13-24 months,9277,48,45-59,no checking account,existing credits paid back duly till now,565,540+,Auto-approve,0.0628,0,262.17
+883,car (new),30,25-36 months,2181,36,35-44,0 <= ... < 200 DM,critical account/other credits existing,524,520-539,Refer to review,0.2154,0,211.4
+884,domestic appliances,18,13-24 months,1098,65,60+,no checking account,critical account/other credits existing,542,540+,Auto-approve,0.129,0,63.74
+885,radio/television,24,13-24 months,4057,43,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,509,500-519,Auto-decline,0.3221,1,588.04
+886,retraining,12,1-12 months,795,53,45-59,... < 100 DM,existing credits paid back duly till now,480,480-499,Auto-decline,0.5598,1,200.27
+887,others,24,13-24 months,2825,34,25-34,0 <= ... < 200 DM,critical account/other credits existing,530,520-539,Refer to review,0.182,0,231.37
+888,others,48,37+ months,15672,23,<25,0 <= ... < 200 DM,existing credits paid back duly till now,476,<480,Auto-decline,0.598,1,4217.34
+889,car (new),36,25-36 months,6614,34,25-34,no checking account,critical account/other credits existing,525,520-539,Refer to review,0.2101,0,625.32
+890,car (used),28,25-36 months,7824,40,35-44,no checking account,all credits at this bank paid back duly,548,540+,Auto-approve,0.1083,0,381.3
+891,others,27,25-36 months,2442,43,35-44,... < 100 DM,critical account/other credits existing,491,480-499,Auto-decline,0.4678,0,514.07
+892,domestic appliances,15,13-24 months,1829,46,45-59,no checking account,critical account/other credits existing,584,540+,Auto-approve,0.0338,0,27.82
+893,car (new),12,1-12 months,2171,38,35-44,... < 100 DM,critical account/other credits existing,500,500-519,Auto-decline,0.3899,0,380.91
+894,car (used),36,25-36 months,5800,34,25-34,0 <= ... < 200 DM,critical account/other credits existing,507,500-519,Auto-decline,0.3356,0,875.92
+895,domestic appliances,18,13-24 months,1169,29,25-34,no checking account,critical account/other credits existing,578,540+,Auto-approve,0.0406,0,21.36
+896,car (used),36,25-36 months,8947,31,25-34,no checking account,delay in paying off in the past,545,540+,Auto-approve,0.1176,0,473.48
+897,domestic appliances,21,13-24 months,2606,28,25-34,... < 100 DM,existing credits paid back duly till now,491,480-499,Auto-decline,0.4707,0,551.99
+898,radio/television,12,1-12 months,1592,35,35-44,no checking account,critical account/other credits existing,593,540+,Auto-approve,0.0248,0,17.77
+899,radio/television,15,13-24 months,2186,33,25-34,no checking account,existing credits paid back duly till now,555,540+,Auto-approve,0.0874,0,85.98
+900,radio/television,18,13-24 months,4153,42,35-44,... < 100 DM,existing credits paid back duly till now,495,480-499,Auto-decline,0.4324,1,808.09
+901,car (new),16,13-24 months,2625,43,35-44,... < 100 DM,critical account/other credits existing,523,520-539,Refer to review,0.2225,1,262.83
+902,car (new),20,13-24 months,3485,44,35-44,no checking account,critical account/other credits existing,562,540+,Auto-approve,0.07,0,109.78
+903,car (used),36,25-36 months,10477,42,35-44,no checking account,critical account/other credits existing,559,540+,Auto-approve,0.0768,0,362.09
+904,domestic appliances,15,13-24 months,1386,40,35-44,no checking account,existing credits paid back duly till now,563,540+,Auto-approve,0.0671,0,41.85
+905,domestic appliances,24,13-24 months,1278,36,35-44,no checking account,existing credits paid back duly till now,545,540+,Auto-approve,0.1178,0,67.75
+906,domestic appliances,12,1-12 months,1107,20,<25,... < 100 DM,existing credits paid back duly till now,513,500-519,Auto-decline,0.2929,0,145.91
+907,car (new),21,13-24 months,3763,24,<25,... < 100 DM,existing credits paid back duly till now,504,500-519,Auto-decline,0.3554,0,601.82
+908,retraining,36,25-36 months,3711,27,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,488,480-499,Auto-decline,0.492,0,821.62
+909,car (used),15,13-24 months,3594,46,45-59,no checking account,delay in paying off in the past,568,540+,Auto-approve,0.0574,0,92.83
+910,car (new),9,1-12 months,3195,33,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,534,520-539,Refer to review,0.1646,0,236.65
+911,domestic appliances,36,25-36 months,4454,34,25-34,no checking account,delay in paying off in the past,525,520-539,Refer to review,0.2138,0,428.52
+912,radio/television,24,13-24 months,4736,25,25-34,0 <= ... < 200 DM,critical account/other credits existing,504,500-519,Auto-decline,0.3601,1,767.45
+913,domestic appliances,30,25-36 months,2991,25,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,543,540+,Auto-approve,0.126,0,169.59
+914,others,11,1-12 months,2142,28,25-34,no checking account,existing credits paid back duly till now,571,540+,Auto-approve,0.0511,0,49.26
+915,others,24,13-24 months,3161,31,25-34,... < 100 DM,all credits at this bank paid back duly,454,<480,Auto-decline,0.7609,1,1082.34
+916,furniture/equipment,48,37+ months,18424,32,25-34,0 <= ... < 200 DM,no credits taken/all credits paid back duly,432,<480,Auto-decline,0.8711,1,7222.12
+917,car (used),10,1-12 months,2848,32,25-34,no checking account,existing credits paid back duly till now,578,540+,Auto-approve,0.0416,0,53.31
+918,car (new),6,1-12 months,14896,68,60+,... < 100 DM,existing credits paid back duly till now,484,480-499,Auto-decline,0.5258,1,3524.54
+919,radio/television,24,13-24 months,2359,33,25-34,... < 100 DM,existing credits paid back duly till now,488,480-499,Auto-decline,0.493,1,523.34
+920,radio/television,24,13-24 months,3345,39,35-44,... < 100 DM,existing credits paid back duly till now,485,480-499,Auto-decline,0.5149,1,775.05
+921,radio/television,18,13-24 months,1817,28,25-34,no checking account,critical account/other credits existing,530,520-539,Refer to review,0.1855,0,151.67
+922,domestic appliances,48,37+ months,12749,37,35-44,no checking account,delay in paying off in the past,540,540+,Auto-approve,0.1373,0,787.7
+923,domestic appliances,9,1-12 months,1366,22,<25,... < 100 DM,existing credits paid back duly till now,491,480-499,Auto-decline,0.4632,1,284.73
+924,car (new),12,1-12 months,2002,30,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,508,500-519,Auto-decline,0.3293,0,296.67
+925,radio/television,24,13-24 months,6872,55,45-59,... < 100 DM,all credits at this bank paid back duly,442,<480,Auto-decline,0.8253,1,2552.16
+926,car (new),12,1-12 months,697,46,45-59,... < 100 DM,all credits at this bank paid back duly,444,<480,Auto-decline,0.8152,1,255.69
+927,radio/television,18,13-24 months,1049,21,<25,... < 100 DM,critical account/other credits existing,480,480-499,Auto-decline,0.5624,0,265.48
+928,car (used),48,37+ months,10297,39,35-44,... < 100 DM,existing credits paid back duly till now,463,<480,Auto-decline,0.694,1,3215.75
+929,domestic appliances,30,25-36 months,1867,58,45-59,no checking account,existing credits paid back duly till now,563,540+,Auto-approve,0.0667,0,56.04
+930,car (new),12,1-12 months,1344,43,35-44,... < 100 DM,delay in paying off in the past,491,480-499,Auto-decline,0.4675,0,282.74
+931,radio/television,24,13-24 months,1747,24,<25,... < 100 DM,existing credits paid back duly till now,475,<480,Auto-decline,0.6033,0,474.28
+932,domestic appliances,9,1-12 months,1670,22,<25,0 <= ... < 200 DM,existing credits paid back duly till now,509,500-519,Auto-decline,0.3212,1,241.38
+933,car (new),9,1-12 months,1224,30,25-34,no checking account,critical account/other credits existing,565,540+,Auto-approve,0.0637,0,35.09
+934,domestic appliances,12,1-12 months,522,42,35-44,no checking account,critical account/other credits existing,590,540+,Auto-approve,0.0272,0,6.39
+935,domestic appliances,12,1-12 months,1498,23,<25,... < 100 DM,existing credits paid back duly till now,495,480-499,Auto-decline,0.4281,0,288.58
+936,domestic appliances,30,25-36 months,1919,30,25-34,0 <= ... < 200 DM,delay in paying off in the past,497,480-499,Auto-decline,0.4121,1,355.87
+937,domestic appliances,9,1-12 months,745,28,25-34,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,539,520-539,Refer to review,0.141,1,47.27
+938,domestic appliances,6,1-12 months,2063,30,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,501,500-519,Auto-decline,0.3799,0,352.68
+939,retraining,60,37+ months,6288,42,35-44,0 <= ... < 200 DM,existing credits paid back duly till now,444,<480,Auto-decline,0.8162,1,2309.52
+940,car (used),24,13-24 months,6842,46,45-59,no checking account,critical account/other credits existing,581,540+,Auto-approve,0.0375,0,115.46
+941,car (new),12,1-12 months,3527,45,45-59,no checking account,existing credits paid back duly till now,558,540+,Auto-approve,0.0788,0,125.07
+942,car (new),10,1-12 months,1546,31,25-34,no checking account,existing credits paid back duly till now,536,520-539,Refer to review,0.1556,0,108.25
+943,radio/television,24,13-24 months,929,31,25-34,no checking account,existing credits paid back duly till now,547,540+,Auto-approve,0.1109,0,46.36
+944,car (new),4,1-12 months,1455,42,35-44,no checking account,critical account/other credits existing,556,540+,Auto-approve,0.0846,0,55.39
+945,radio/television,15,13-24 months,1845,46,45-59,... < 100 DM,existing credits paid back duly till now,514,500-519,Auto-decline,0.2856,0,237.12
+946,car (new),48,37+ months,8358,30,25-34,0 <= ... < 200 DM,no credits taken/all credits paid back duly,451,<480,Auto-decline,0.7791,0,2930.27
+947,radio/television,24,13-24 months,3349,30,25-34,... < 100 DM,all credits at this bank paid back duly,465,<480,Auto-decline,0.6798,1,1024.49
+948,car (new),12,1-12 months,2859,38,35-44,no checking account,existing credits paid back duly till now,552,540+,Auto-approve,0.094,0,120.94
+949,radio/television,18,13-24 months,1533,43,35-44,no checking account,existing credits paid back duly till now,517,500-519,Auto-decline,0.2649,1,182.74
+950,domestic appliances,24,13-24 months,3621,31,25-34,no checking account,existing credits paid back duly till now,558,540+,Auto-approve,0.0781,1,127.26
+951,others,18,13-24 months,3590,40,35-44,0 <= ... < 200 DM,critical account/other credits existing,501,500-519,Auto-decline,0.3813,0,615.99
+952,others,36,25-36 months,2145,24,<25,... < 100 DM,delay in paying off in the past,487,480-499,Auto-decline,0.4971,1,479.83
+953,car (used),24,13-24 months,4113,28,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,537,520-539,Refer to review,0.151,1,279.48
+954,radio/television,36,25-36 months,10974,26,25-34,no checking account,existing credits paid back duly till now,506,500-519,Auto-decline,0.3427,1,1692.36
+955,car (new),12,1-12 months,1893,29,25-34,... < 100 DM,existing credits paid back duly till now,495,480-499,Auto-decline,0.4324,0,368.34
+956,domestic appliances,24,13-24 months,1231,57,45-59,... < 100 DM,critical account/other credits existing,540,540+,Auto-approve,0.1384,0,76.67
+957,domestic appliances,30,25-36 months,3656,49,45-59,... >= 200 DM / salary for at least 1 year,critical account/other credits existing,554,540+,Auto-approve,0.0911,0,149.88
+958,domestic appliances,9,1-12 months,1154,37,35-44,0 <= ... < 200 DM,critical account/other credits existing,541,540+,Auto-approve,0.1324,0,68.76
+959,car (new),28,25-36 months,4006,45,45-59,... < 100 DM,existing credits paid back duly till now,489,480-499,Auto-decline,0.4833,1,871.24
+960,radio/television,24,13-24 months,3069,30,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,485,480-499,Auto-decline,0.5152,0,711.52
+961,domestic appliances,6,1-12 months,1740,30,25-34,no checking account,critical account/other credits existing,594,540+,Auto-approve,0.0241,0,18.87
+962,car (new),21,13-24 months,2353,47,45-59,0 <= ... < 200 DM,delay in paying off in the past,496,480-499,Auto-decline,0.42,0,444.72
+963,car (new),15,13-24 months,3556,29,25-34,no checking account,existing credits paid back duly till now,545,540+,Auto-approve,0.1185,0,189.62
+964,domestic appliances,24,13-24 months,2397,35,35-44,no checking account,existing credits paid back duly till now,573,540+,Auto-approve,0.0484,1,52.21
+965,education,6,1-12 months,454,22,<25,0 <= ... < 200 DM,existing credits paid back duly till now,491,480-499,Auto-decline,0.4702,0,96.06
+966,domestic appliances,30,25-36 months,1715,26,25-34,0 <= ... < 200 DM,existing credits paid back duly till now,519,500-519,Auto-decline,0.2513,0,193.94
+967,domestic appliances,27,25-36 months,2520,23,<25,0 <= ... < 200 DM,critical account/other credits existing,535,520-539,Refer to review,0.1579,1,179.06
+968,domestic appliances,15,13-24 months,3568,54,45-59,no checking account,existing credits paid back duly till now,549,540+,Auto-approve,0.104,0,166.98
+969,domestic appliances,42,37+ months,7166,29,25-34,no checking account,existing credits paid back duly till now,555,540+,Auto-approve,0.0872,0,281.19
+970,car (new),11,1-12 months,3939,40,35-44,... < 100 DM,critical account/other credits existing,524,520-539,Refer to review,0.2169,0,384.47
+971,education,15,13-24 months,1514,22,<25,0 <= ... < 200 DM,existing credits paid back duly till now,492,480-499,Auto-decline,0.4539,0,309.24
+972,car (new),24,13-24 months,7393,43,35-44,no checking account,existing credits paid back duly till now,511,500-519,Auto-decline,0.3021,0,1005.04
+973,car (new),24,13-24 months,1193,29,25-34,... < 100 DM,all credits at this bank paid back duly,432,<480,Auto-decline,0.8704,1,467.27
+974,others,60,37+ months,7297,36,35-44,... < 100 DM,existing credits paid back duly till now,441,<480,Auto-decline,0.8333,1,2736.27
+975,domestic appliances,30,25-36 months,2831,33,25-34,no checking account,critical account/other credits existing,563,540+,Auto-approve,0.0666,0,84.85
+976,domestic appliances,24,13-24 months,1258,57,45-59,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,540,540+,Auto-approve,0.1382,0,78.24
+977,domestic appliances,6,1-12 months,753,64,60+,0 <= ... < 200 DM,existing credits paid back duly till now,527,520-539,Refer to review,0.2002,0,67.84
+978,others,18,13-24 months,2427,42,35-44,0 <= ... < 200 DM,delay in paying off in the past,516,500-519,Auto-decline,0.272,0,297.06
+979,car (new),24,13-24 months,2538,47,45-59,no checking account,delay in paying off in the past,538,520-539,Refer to review,0.1484,1,169.49
+980,car (new),15,13-24 months,1264,25,25-34,0 <= ... < 200 DM,all credits at this bank paid back duly,483,480-499,Auto-decline,0.5353,1,304.48
+981,radio/television,30,25-36 months,8386,49,45-59,0 <= ... < 200 DM,critical account/other credits existing,512,500-519,Auto-decline,0.2981,1,1124.94
+982,others,48,37+ months,4844,33,25-34,no checking account,existing credits paid back duly till now,492,480-499,Auto-decline,0.4621,1,1007.29
+983,car (new),21,13-24 months,2923,28,25-34,... >= 200 DM / salary for at least 1 year,existing credits paid back duly till now,507,500-519,Auto-decline,0.3344,0,439.85
+984,car (used),36,25-36 months,8229,26,25-34,... < 100 DM,existing credits paid back duly till now,493,480-499,Auto-decline,0.446,1,1651.56
+985,radio/television,24,13-24 months,2028,30,25-34,no checking account,critical account/other credits existing,561,540+,Auto-approve,0.071,0,64.79
+986,radio/television,15,13-24 months,1433,25,25-34,... < 100 DM,critical account/other credits existing,504,500-519,Auto-decline,0.3548,0,228.79
+987,others,42,37+ months,6289,33,25-34,... >= 200 DM / salary for at least 1 year,no credits taken/all credits paid back duly,457,<480,Auto-decline,0.7429,0,2102.44
+988,domestic appliances,13,13-24 months,1409,64,60+,no checking account,existing credits paid back duly till now,563,540+,Auto-approve,0.0673,0,42.67
+989,car (used),24,13-24 months,6579,29,25-34,... < 100 DM,existing credits paid back duly till now,464,<480,Auto-decline,0.6881,0,2037.15
+990,domestic appliances,24,13-24 months,1743,48,45-59,0 <= ... < 200 DM,critical account/other credits existing,522,520-539,Refer to review,0.2269,0,177.97
+991,retraining,12,1-12 months,3565,37,35-44,no checking account,critical account/other credits existing,553,540+,Auto-approve,0.0922,0,147.91
+992,domestic appliances,15,13-24 months,1569,34,25-34,no checking account,all credits at this bank paid back duly,538,520-539,Refer to review,0.1448,0,102.24
+993,domestic appliances,18,13-24 months,1936,23,<25,... < 100 DM,existing credits paid back duly till now,524,520-539,Refer to review,0.2175,0,189.49
+994,radio/television,36,25-36 months,3959,30,25-34,... < 100 DM,existing credits paid back duly till now,458,<480,Auto-decline,0.7323,0,1304.63
+995,car (new),12,1-12 months,2390,50,45-59,no checking account,existing credits paid back duly till now,555,540+,Auto-approve,0.0874,0,94.0
+996,radio/television,12,1-12 months,1736,31,25-34,no checking account,existing credits paid back duly till now,559,540+,Auto-approve,0.0775,0,60.54
+997,car (used),30,25-36 months,3857,40,35-44,... < 100 DM,existing credits paid back duly till now,500,500-519,Auto-decline,0.3872,0,672.04
+998,domestic appliances,12,1-12 months,804,38,35-44,no checking account,existing credits paid back duly till now,551,540+,Auto-approve,0.0974,0,35.24
+999,domestic appliances,45,37+ months,1845,23,<25,... < 100 DM,existing credits paid back duly till now,474,<480,Auto-decline,0.6139,1,509.69
+1000,car (used),45,37+ months,4576,27,25-34,0 <= ... < 200 DM,critical account/other credits existing,526,520-539,Refer to review,0.2056,0,423.37
