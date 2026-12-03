@@ -48,6 +48,19 @@ pytest                 # 17 tests
 
 On Windows Command Prompt the same commands work; open `output\credit_strategy.xlsx` in Excel.
 
+
+## Power BI dashboard
+
+![Power BI credit risk dashboard](powerbi/dashboard.png)
+
+Built in Power BI Desktop on `powerbi/credit_applications.csv` (one row per application with its score, score band, decision, default flag and expected loss), loaded straight from this repo's raw GitHub URL.
+
+- **KPI cards:** applications (1,000), approval rate (32.5%), bad rate (30.0%), expected loss (524.49K DM), average score (519.77)
+- **Bad rate by score band:** falls from about 62% below 480 to about 8% at 540+, so the score ranks risk well
+- **Applications by decision:** auto-decline, auto-approve and refer-to-review volumes from the three-band strategy
+- **Slicer on loan purpose:** every visual updates for the selected purpose
+- **DAX measures:** in [`powerbi/measures.dax`](powerbi/measures.dax)
+
 ## Honest limits
 
 - 1,000 historical applications, amounts in Deutsche Mark: good for showing the method, too small and old for a real lender.
@@ -57,6 +70,6 @@ On Windows Command Prompt the same commands work; open `output\credit_strategy.x
 
 ## Tech
 
-Python · pandas · NumPy · scikit-learn · SQL (SQLite, Google BigQuery) · Matplotlib · openpyxl (Excel) · python-pptx (PowerPoint) · pytest · GitHub Actions
+Python · pandas · NumPy · scikit-learn · SQL (SQLite, Google BigQuery) · Power BI (DAX) · Matplotlib · openpyxl (Excel) · python-pptx (PowerPoint) · pytest · GitHub Actions
 
 Data: German Credit (Hofmann), UCI Machine Learning Repository, CC BY 4.0.

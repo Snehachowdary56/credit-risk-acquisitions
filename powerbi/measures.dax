@@ -1,0 +1,18 @@
+-- DAX measures used in the Power BI dashboard (table: credit_applications)
+Applications = COUNTROWS(credit_applications)
+
+Approval Rate =
+DIVIDE(
+    CALCULATE(COUNTROWS(credit_applications), credit_applications[decision] = "Auto-approve"),
+    [Applications]
+)
+
+Bad Rate =
+DIVIDE(
+    COUNTROWS(FILTER(credit_applications, credit_applications[bad] & "" IN {"1", "True", "true"})),
+    [Applications]
+)
+
+Expected Loss (DM) = SUM(credit_applications[expected_loss_dm])
+
+Average Score = AVERAGE(credit_applications[score])
