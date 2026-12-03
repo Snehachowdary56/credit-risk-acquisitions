@@ -60,6 +60,7 @@ Built in Power BI Desktop on `powerbi/credit_applications.csv` (one row per appl
 - **Applications by decision:** auto-decline, auto-approve and refer-to-review volumes from the three-band strategy
 - **Slicer on loan purpose:** every visual updates for the selected purpose
 - **DAX measures:** in [`powerbi/measures.dax`](powerbi/measures.dax)
+- **Report file:** [`powerbi/Credit_Risk_Dashboard.pbix`](powerbi/Credit_Risk_Dashboard.pbix) (open in Power BI Desktop)
 
 ## Honest limits
 
